@@ -3,18 +3,6 @@
   "paused": false,
   "open": [
     {
-      "symbol": "INFINITE",
-      "chain": "solana",
-      "address": "GfrVn3DjWvKSZYJRg2mBuqPbwuqoqgwYSvy5UMsEpump",
-      "source": "new",
-      "entry_price": 0.000361,
-      "peak_price": 0.000361,
-      "trailing_active": false,
-      "entry_time": "2026-11-30T14:31:08.743384+00:00",
-      "score": 83,
-      "status": "open"
-    },
-    {
       "symbol": "Arlu",
       "chain": "elysium",
       "address": "0xD0c151DD545f7a6c16Dc10F60BB4140d30DDC26c",
@@ -24,7 +12,11 @@
       "trailing_active": false,
       "entry_time": "2026-11-30T14:31:10.170677+00:00",
       "score": 73,
-      "status": "open"
+      "status": "open",
+      "api_failures": 0,
+      "current_pct": -7.69,
+      "peak_volume_m5": 14300.92,
+      "milestones_hit": []
     }
   ],
   "closed": [
@@ -309868,6 +309860,25 @@
       "exit_price": 0.0001172,
       "exit_pct": -23.85,
       "exit_time": "2026-11-30T14:22:26.641528+00:00"
+    },
+    {
+      "symbol": "INFINITE",
+      "chain": "solana",
+      "address": "GfrVn3DjWvKSZYJRg2mBuqPbwuqoqgwYSvy5UMsEpump",
+      "source": "new",
+      "entry_price": 0.000361,
+      "peak_price": 0.000361,
+      "trailing_active": false,
+      "entry_time": "2026-11-30T14:31:08.743384+00:00",
+      "score": 83,
+      "status": "SL",
+      "api_failures": 0,
+      "current_pct": -27.67,
+      "peak_volume_m5": 45615.77,
+      "milestones_hit": [],
+      "exit_price": 0.0002611,
+      "exit_pct": -27.67,
+      "exit_time": "2026-11-30T14:32:44.170191+00:00"
     }
   ],
   "alerted": {
@@ -325585,6 +325596,7 @@
     "0x5ACb7cF7eA9f97416f51be7B6488F35ef005ab48": "2026-11-30T13:11:44.704520+00:00",
     "0xbb5629257e6A28Fe3dbd8f9eB032129FE238d7b6": "2026-11-30T13:23:42.782816+00:00",
     "A8S9fxEkm1Fy17HUT13xNnKvUuSDk5JMn4XkNgfgpump": "2026-11-30T13:34:27.822047+00:00",
-    "daKZvBEvEvtnX5nhHjoNiuSTWQu5EFWBEJDPkZnm7or": "2026-11-30T14:22:26.641528+00:00"
+    "daKZvBEvEvtnX5nhHjoNiuSTWQu5EFWBEJDPkZnm7or": "2026-11-30T14:22:26.641528+00:00",
+    "GfrVn3DjWvKSZYJRg2mBuqPbwuqoqgwYSvy5UMsEpump": "2026-11-30T14:32:44.170191+00:00"
   }
 }
