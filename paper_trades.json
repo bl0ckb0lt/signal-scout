@@ -3,32 +3,20 @@
   "paused": false,
   "open": [
     {
-      "symbol": "CS",
-      "chain": "solana",
-      "address": "skAhvoRth1tfy8T8q5LmiA8JxijkmbJyYRPqdD8pump",
-      "source": "new",
-      "entry_price": 0.0002887,
-      "peak_price": 0.0003565,
-      "trailing_active": true,
-      "entry_time": "2026-11-30T23:11:00.754375+00:00",
-      "score": 64,
-      "status": "open",
-      "api_failures": 0,
-      "current_pct": 17.18,
-      "peak_volume_m5": 1527.35,
-      "milestones_hit": []
-    },
-    {
       "symbol": "WINSTON",
       "chain": "robinhood",
       "address": "0xFbE44B1d2611e1D6C6048f07D76b973a44Ce7b5f",
       "source": "new",
       "entry_price": 0.0002226,
-      "peak_price": 0.0002226,
+      "peak_price": 0.0002512,
       "trailing_active": false,
       "entry_time": "2026-11-30T23:41:06.805925+00:00",
       "score": 77,
-      "status": "open"
+      "status": "open",
+      "api_failures": 0,
+      "current_pct": 12.85,
+      "peak_volume_m5": 20820.42,
+      "milestones_hit": []
     }
   ],
   "closed": [
@@ -310484,6 +310472,25 @@
       "exit_price": 0.0002931,
       "exit_pct": -26.74,
       "exit_time": "2026-11-30T23:30:15.892479+00:00"
+    },
+    {
+      "symbol": "CS",
+      "chain": "solana",
+      "address": "skAhvoRth1tfy8T8q5LmiA8JxijkmbJyYRPqdD8pump",
+      "source": "new",
+      "entry_price": 0.0002887,
+      "peak_price": 0.0003565,
+      "trailing_active": true,
+      "entry_time": "2026-11-30T23:11:00.754375+00:00",
+      "score": 64,
+      "status": "VOL_DECAY",
+      "api_failures": 0,
+      "current_pct": 16.04,
+      "peak_volume_m5": 1527.35,
+      "milestones_hit": [],
+      "exit_price": 0.000335,
+      "exit_pct": 16.04,
+      "exit_time": "2026-11-30T23:43:18.959112+00:00"
     }
   ],
   "alerted": {
@@ -326233,6 +326240,7 @@
     "0x27CfCe7D7A2fD1f7EE5e40aa77bAFeC39F436d2c": "2026-11-30T21:45:49.838896+00:00",
     "0x57073bD51A4e260cD076bb64CF7A9Ce3bBebC0D4": "2026-11-30T22:33:28.779855+00:00",
     "DLeZWYiNT27fkdb9EiccG1zVeiiL7JwZtmXKXmyLpump": "2026-11-30T23:02:26.592905+00:00",
-    "7SmWoBpeb1TmAqDsFy5zQkU1nvEJsGu16S3cbDFUpump": "2026-11-30T23:30:15.892479+00:00"
+    "7SmWoBpeb1TmAqDsFy5zQkU1nvEJsGu16S3cbDFUpump": "2026-11-30T23:30:15.892479+00:00",
+    "skAhvoRth1tfy8T8q5LmiA8JxijkmbJyYRPqdD8pump": "2026-11-30T23:43:18.959112+00:00"
   }
 }
