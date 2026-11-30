@@ -1,40 +1,7 @@
 {
   "last_update_id": 146423266,
   "paused": false,
-  "open": [
-    {
-      "symbol": "Tofu",
-      "chain": "elysium",
-      "address": "0x43f93B5C423a886CCA213861236C335bAdBE8Db2",
-      "source": "new",
-      "entry_price": 0.0001408,
-      "peak_price": 0.0001565,
-      "trailing_active": false,
-      "entry_time": "2026-11-30T19:01:02.667595+00:00",
-      "score": 63,
-      "status": "open",
-      "api_failures": 0,
-      "current_pct": 8.17,
-      "peak_volume_m5": 13663.53,
-      "milestones_hit": []
-    },
-    {
-      "symbol": "BENI",
-      "chain": "robinhood",
-      "address": "0x9EcA2565b6cdd6aaaE2eC681d9bb716863ea59Bc",
-      "source": "new",
-      "entry_price": 0.0003684,
-      "peak_price": 0.0004619,
-      "trailing_active": true,
-      "entry_time": "2026-11-30T19:20:59.953847+00:00",
-      "score": 72,
-      "status": "open",
-      "api_failures": 0,
-      "current_pct": 25.38,
-      "peak_volume_m5": 26315.81,
-      "milestones_hit": []
-    }
-  ],
+  "open": [],
   "closed": [
     {
       "symbol": "PIC",
@@ -310237,6 +310204,44 @@
       "exit_price": 0.0001054,
       "exit_pct": -13.89,
       "exit_time": "2026-11-30T19:24:06.187532+00:00"
+    },
+    {
+      "symbol": "Tofu",
+      "chain": "elysium",
+      "address": "0x43f93B5C423a886CCA213861236C335bAdBE8Db2",
+      "source": "new",
+      "entry_price": 0.0001408,
+      "peak_price": 0.0001565,
+      "trailing_active": false,
+      "entry_time": "2026-11-30T19:01:02.667595+00:00",
+      "score": 63,
+      "status": "SL",
+      "api_failures": 0,
+      "current_pct": -17.26,
+      "peak_volume_m5": 13663.53,
+      "milestones_hit": [],
+      "exit_price": 0.0001165,
+      "exit_pct": -17.26,
+      "exit_time": "2026-11-30T19:27:51.981007+00:00"
+    },
+    {
+      "symbol": "BENI",
+      "chain": "robinhood",
+      "address": "0x9EcA2565b6cdd6aaaE2eC681d9bb716863ea59Bc",
+      "source": "new",
+      "entry_price": 0.0003684,
+      "peak_price": 0.0004619,
+      "trailing_active": true,
+      "entry_time": "2026-11-30T19:20:59.953847+00:00",
+      "score": 72,
+      "status": "TSL",
+      "api_failures": 0,
+      "current_pct": 12.4,
+      "peak_volume_m5": 36923.86,
+      "milestones_hit": [],
+      "exit_price": 0.0004141,
+      "exit_pct": 12.4,
+      "exit_time": "2026-11-30T19:27:52.817064+00:00"
     }
   ],
   "alerted": {
@@ -325973,6 +325978,8 @@
     "0x339648eE6c0cb89676984adb0C1EdAEADFFc098C": "2026-11-30T18:02:47.201522+00:00",
     "0x9Cd3f92951f9dDe895cB48b38152332A8A1D1d7B": "2026-11-30T18:25:15.708357+00:00",
     "0xc09a8a923b89397512b621e35fd3845a8a4a2cb4": "2026-11-30T18:38:20.090675+00:00",
-    "0xE85Ba1c3B328436fe465204E584aa09B4aF67777": "2026-11-30T19:24:06.187532+00:00"
+    "0xE85Ba1c3B328436fe465204E584aa09B4aF67777": "2026-11-30T19:24:06.187532+00:00",
+    "0x43f93B5C423a886CCA213861236C335bAdBE8Db2": "2026-11-30T19:27:51.981007+00:00",
+    "0x9EcA2565b6cdd6aaaE2eC681d9bb716863ea59Bc": "2026-11-30T19:27:52.817064+00:00"
   }
 }
