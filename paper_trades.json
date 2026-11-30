@@ -14,33 +14,9 @@
       "score": 91,
       "status": "open",
       "api_failures": 0,
-      "current_pct": 35.45,
+      "current_pct": 30.74,
       "peak_volume_m5": 13479.99,
       "milestones_hit": []
-    },
-    {
-      "symbol": "Yumi",
-      "chain": "solana",
-      "address": "3aLEnF6X2NdVmbRmoMNotnuWB1FHi6XVpfFbNGPLpump",
-      "source": "new",
-      "entry_price": 0.000224,
-      "peak_price": 0.000224,
-      "trailing_active": false,
-      "entry_time": "2026-11-30T17:30:57.774477+00:00",
-      "score": 83,
-      "status": "open"
-    },
-    {
-      "symbol": "CEO",
-      "chain": "robinhood",
-      "address": "0x24b980EbD8F1944C4Fa47f72B199eDBB7C4Be67D",
-      "source": "new",
-      "entry_price": 0.000112,
-      "peak_price": 0.000112,
-      "trailing_active": false,
-      "entry_time": "2026-11-30T17:30:59.235102+00:00",
-      "score": 73,
-      "status": "open"
     },
     {
       "symbol": "RAM",
@@ -52,7 +28,11 @@
       "trailing_active": false,
       "entry_time": "2026-11-30T17:31:00.636451+00:00",
       "score": 67,
-      "status": "open"
+      "status": "open",
+      "api_failures": 0,
+      "current_pct": -1.39,
+      "peak_volume_m5": 47481.7,
+      "milestones_hit": []
     }
   ],
   "closed": [
@@ -310086,6 +310066,44 @@
       "exit_price": 0.0001347,
       "exit_pct": -10.62,
       "exit_time": "2026-11-30T17:14:06.417719+00:00"
+    },
+    {
+      "symbol": "Yumi",
+      "chain": "solana",
+      "address": "3aLEnF6X2NdVmbRmoMNotnuWB1FHi6XVpfFbNGPLpump",
+      "source": "new",
+      "entry_price": 0.000224,
+      "peak_price": 0.000224,
+      "trailing_active": false,
+      "entry_time": "2026-11-30T17:30:57.774477+00:00",
+      "score": 83,
+      "status": "SL",
+      "api_failures": 0,
+      "current_pct": -12.41,
+      "peak_volume_m5": 16185.5,
+      "milestones_hit": [],
+      "exit_price": 0.0001962,
+      "exit_pct": -12.41,
+      "exit_time": "2026-11-30T17:32:49.414721+00:00"
+    },
+    {
+      "symbol": "CEO",
+      "chain": "robinhood",
+      "address": "0x24b980EbD8F1944C4Fa47f72B199eDBB7C4Be67D",
+      "source": "new",
+      "entry_price": 0.000112,
+      "peak_price": 0.000112,
+      "trailing_active": false,
+      "entry_time": "2026-11-30T17:30:59.235102+00:00",
+      "score": 73,
+      "status": "SL",
+      "api_failures": 0,
+      "current_pct": -11.55,
+      "peak_volume_m5": 17261.82,
+      "milestones_hit": [],
+      "exit_price": 9.906e-05,
+      "exit_pct": -11.55,
+      "exit_time": "2026-11-30T17:32:50.201122+00:00"
     }
   ],
   "alerted": {
@@ -325813,6 +325831,8 @@
     "0x252D79b9e196aeE2F89ce5f9Fc5eD97714c3071B": "2026-11-30T15:52:28.247147+00:00",
     "DpbR6Z5anp3rTGsjYBkUCbZjHb1T3W2SMjrsZrKppump": "2026-11-30T16:36:52.859686+00:00",
     "0x1487eb403c5ed3d8f8968871bc3752a3afc2bc5b": "2026-11-30T17:02:07.894104+00:00",
-    "0x6f53f9833a9da0590b301f17cf3155282bbb2852": "2026-11-30T17:14:06.417719+00:00"
+    "0x6f53f9833a9da0590b301f17cf3155282bbb2852": "2026-11-30T17:14:06.417719+00:00",
+    "3aLEnF6X2NdVmbRmoMNotnuWB1FHi6XVpfFbNGPLpump": "2026-11-30T17:32:49.414721+00:00",
+    "0x24b980EbD8F1944C4Fa47f72B199eDBB7C4Be67D": "2026-11-30T17:32:50.201122+00:00"
   }
 }
