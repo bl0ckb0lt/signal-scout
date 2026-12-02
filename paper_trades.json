@@ -3,28 +3,20 @@
   "paused": false,
   "open": [
     {
-      "symbol": "SI",
-      "chain": "solana",
-      "address": "Fpgb1DYdckDavGYn5qdHygj35wx3yTgeFcnwcp1Xpump",
-      "source": "new",
-      "entry_price": 0.0003906,
-      "peak_price": 0.0003906,
-      "trailing_active": false,
-      "entry_time": "2026-12-02T18:20:41.603842+00:00",
-      "score": 86,
-      "status": "open"
-    },
-    {
       "symbol": "TAILINU",
       "chain": "solana",
       "address": "CpE8YoD6XcjEDrmx8bsDW6yeVekX9JGVLvugCdq7pump",
       "source": "new",
       "entry_price": 0.0001711,
-      "peak_price": 0.0001711,
+      "peak_price": 0.0001862,
       "trailing_active": false,
       "entry_time": "2026-12-02T18:20:43.237873+00:00",
       "score": 83,
-      "status": "open"
+      "status": "open",
+      "api_failures": 0,
+      "current_pct": 8.83,
+      "peak_volume_m5": 12824.04,
+      "milestones_hit": []
     }
   ],
   "closed": [
@@ -312300,6 +312292,25 @@
       "exit_price": 0.0001567,
       "exit_pct": -9.53,
       "exit_time": "2026-12-02T18:19:04.738537+00:00"
+    },
+    {
+      "symbol": "SI",
+      "chain": "solana",
+      "address": "Fpgb1DYdckDavGYn5qdHygj35wx3yTgeFcnwcp1Xpump",
+      "source": "new",
+      "entry_price": 0.0003906,
+      "peak_price": 0.0003906,
+      "trailing_active": false,
+      "entry_time": "2026-12-02T18:20:41.603842+00:00",
+      "score": 86,
+      "status": "SL",
+      "api_failures": 0,
+      "current_pct": -17.84,
+      "peak_volume_m5": 130745.21,
+      "milestones_hit": [],
+      "exit_price": 0.0003209,
+      "exit_pct": -17.84,
+      "exit_time": "2026-12-02T18:22:05.931199+00:00"
     }
   ],
   "alerted": {
@@ -328142,6 +328153,7 @@
     "8svfExWi5beeCMEw7qJcyESWjGnstBtacJ4NjECzpump": "2026-12-02T17:26:57.887374+00:00",
     "3RZeRUhQVALrP8uZ8X7VsobF49EzxDemdN4NCqqSpump": "2026-12-02T18:08:56.730271+00:00",
     "Cx5GUbRNhtwux8P8YCRD5wfmnUeUKuvss7yPQAKBpump": "2026-12-02T18:18:08.510221+00:00",
-    "0xa698ddceaD546AC40ae09D3f9fbC235Cf6236797": "2026-12-02T18:19:04.738537+00:00"
+    "0xa698ddceaD546AC40ae09D3f9fbC235Cf6236797": "2026-12-02T18:19:04.738537+00:00",
+    "Fpgb1DYdckDavGYn5qdHygj35wx3yTgeFcnwcp1Xpump": "2026-12-02T18:22:05.931199+00:00"
   }
 }
