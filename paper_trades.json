@@ -3,28 +3,22 @@
   "paused": false,
   "open": [
     {
-      "symbol": "BUFFETT",
-      "chain": "solana",
-      "address": "FUdPXLEE86J6xoppCDgxRrCLgxHzzzGY4QkmK6kCpump",
-      "source": "new",
-      "entry_price": 0.0004511,
-      "peak_price": 0.0004511,
-      "trailing_active": false,
-      "entry_time": "2026-12-02T04:51:09.475557+00:00",
-      "score": 86,
-      "status": "open"
-    },
-    {
       "symbol": "RIP.BUFFETT",
       "chain": "solana",
       "address": "ASieCKyfyH9c3fCBj4RxvvnVeZJx27uNPPzuYwtXpump",
       "source": "new",
       "entry_price": 0.0001705,
-      "peak_price": 0.0001705,
-      "trailing_active": false,
+      "peak_price": 0.0002762,
+      "trailing_active": true,
       "entry_time": "2026-12-02T04:51:11.473228+00:00",
       "score": 73,
-      "status": "open"
+      "status": "open",
+      "api_failures": 0,
+      "current_pct": 61.99,
+      "peak_volume_m5": 8930.02,
+      "milestones_hit": [
+        50
+      ]
     }
   ],
   "closed": [
@@ -311853,6 +311847,25 @@
       "exit_price": 0.0001021,
       "exit_pct": -34.04,
       "exit_time": "2026-12-02T04:43:11.060270+00:00"
+    },
+    {
+      "symbol": "BUFFETT",
+      "chain": "solana",
+      "address": "FUdPXLEE86J6xoppCDgxRrCLgxHzzzGY4QkmK6kCpump",
+      "source": "new",
+      "entry_price": 0.0004511,
+      "peak_price": 0.0004511,
+      "trailing_active": false,
+      "entry_time": "2026-12-02T04:51:09.475557+00:00",
+      "score": 86,
+      "status": "SL",
+      "api_failures": 0,
+      "current_pct": -27.18,
+      "peak_volume_m5": 94485.74,
+      "milestones_hit": [],
+      "exit_price": 0.0003285,
+      "exit_pct": -27.18,
+      "exit_time": "2026-12-02T04:57:55.533848+00:00"
     }
   ],
   "alerted": {
@@ -327673,6 +327686,7 @@
     "8Gk4uEN4gNWmfvgRXaryy2irZ8cRG6ainR7MHd26pump": "2026-12-02T03:18:23.920806+00:00",
     "0xCd6c1131958313d7e96E49CA83f9676f7E233152": "2026-12-02T03:46:49.919651+00:00",
     "9dAgTkaZueD6FvNebDPSJEzG3dUSLcYLoKUgPKJVpump": "2026-12-02T04:38:55.007059+00:00",
-    "BZ3tMRgBkNaTCD52qLLAd8WFtMUnm7eR3vn5PXJWpump": "2026-12-02T04:43:11.060270+00:00"
+    "BZ3tMRgBkNaTCD52qLLAd8WFtMUnm7eR3vn5PXJWpump": "2026-12-02T04:43:11.060270+00:00",
+    "FUdPXLEE86J6xoppCDgxRrCLgxHzzzGY4QkmK6kCpump": "2026-12-02T04:57:55.533848+00:00"
   }
 }
