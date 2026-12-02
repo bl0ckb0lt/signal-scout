@@ -3,18 +3,6 @@
   "paused": false,
   "open": [
     {
-      "symbol": "MOONDOG",
-      "chain": "solana",
-      "address": "Cx5GUbRNhtwux8P8YCRD5wfmnUeUKuvss7yPQAKBpump",
-      "source": "new",
-      "entry_price": 0.0002442,
-      "peak_price": 0.0002442,
-      "trailing_active": false,
-      "entry_time": "2026-12-02T18:17:14.838652+00:00",
-      "score": 83,
-      "status": "open"
-    },
-    {
       "symbol": "HELIOS",
       "chain": "elysium",
       "address": "0xa698ddceaD546AC40ae09D3f9fbC235Cf6236797",
@@ -24,7 +12,11 @@
       "trailing_active": false,
       "entry_time": "2026-12-02T18:17:16.226080+00:00",
       "score": 64,
-      "status": "open"
+      "status": "open",
+      "api_failures": 0,
+      "current_pct": 0.0,
+      "peak_volume_m5": 1500.68,
+      "milestones_hit": []
     }
   ],
   "closed": [
@@ -312262,6 +312254,25 @@
       "exit_price": 1.43e-06,
       "exit_pct": -98.97,
       "exit_time": "2026-12-02T18:08:56.730271+00:00"
+    },
+    {
+      "symbol": "MOONDOG",
+      "chain": "solana",
+      "address": "Cx5GUbRNhtwux8P8YCRD5wfmnUeUKuvss7yPQAKBpump",
+      "source": "new",
+      "entry_price": 0.0002442,
+      "peak_price": 0.0002442,
+      "trailing_active": false,
+      "entry_time": "2026-12-02T18:17:14.838652+00:00",
+      "score": 83,
+      "status": "SL",
+      "api_failures": 0,
+      "current_pct": -17.94,
+      "peak_volume_m5": 28405.92,
+      "milestones_hit": [],
+      "exit_price": 0.0002004,
+      "exit_pct": -17.94,
+      "exit_time": "2026-12-02T18:18:08.510221+00:00"
     }
   ],
   "alerted": {
@@ -328102,6 +328113,7 @@
     "0xb200000000000000000000653c562b8EE60f9D01": "2026-12-02T16:40:06.562731+00:00",
     "AYqrdNmsp2o3EDp37ut9aRdkTx9K8ikvEq4BxDqTpump": "2026-12-02T16:57:40.193215+00:00",
     "8svfExWi5beeCMEw7qJcyESWjGnstBtacJ4NjECzpump": "2026-12-02T17:26:57.887374+00:00",
-    "3RZeRUhQVALrP8uZ8X7VsobF49EzxDemdN4NCqqSpump": "2026-12-02T18:08:56.730271+00:00"
+    "3RZeRUhQVALrP8uZ8X7VsobF49EzxDemdN4NCqqSpump": "2026-12-02T18:08:56.730271+00:00",
+    "Cx5GUbRNhtwux8P8YCRD5wfmnUeUKuvss7yPQAKBpump": "2026-12-02T18:18:08.510221+00:00"
   }
 }
