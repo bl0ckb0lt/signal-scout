@@ -3,28 +3,20 @@
   "paused": false,
   "open": [
     {
-      "symbol": "BUFFETT",
-      "chain": "solana",
-      "address": "FofZKxGv2bhNkzsaP6BWz4tv9FztPCcWaspZdSWBpump",
-      "source": "new",
-      "entry_price": 0.0002237,
-      "peak_price": 0.0002237,
-      "trailing_active": false,
-      "entry_time": "2026-12-02T00:31:00.207931+00:00",
-      "score": 91,
-      "status": "open"
-    },
-    {
       "symbol": "Warren",
       "chain": "solana",
       "address": "F48FcVZSX7yj17mN8ig4GQKY6gM4QK3gzRgxTrTegam4",
       "source": "new",
       "entry_price": 0.03319,
-      "peak_price": 0.03319,
+      "peak_price": 0.03744,
       "trailing_active": false,
       "entry_time": "2026-12-02T00:31:02.045362+00:00",
       "score": 76,
-      "status": "open"
+      "status": "open",
+      "api_failures": 0,
+      "current_pct": 12.81,
+      "peak_volume_m5": 179277.76,
+      "milestones_hit": []
     },
     {
       "symbol": "BUFFETT",
@@ -36,7 +28,11 @@
       "trailing_active": false,
       "entry_time": "2026-12-02T00:31:03.442128+00:00",
       "score": 68,
-      "status": "open"
+      "status": "open",
+      "api_failures": 0,
+      "current_pct": -2.75,
+      "peak_volume_m5": 22244.57,
+      "milestones_hit": []
     }
   ],
   "closed": [
@@ -311550,6 +311546,25 @@
       "exit_price": 0.0001736,
       "exit_pct": 12.95,
       "exit_time": "2026-12-02T00:03:50.355295+00:00"
+    },
+    {
+      "symbol": "BUFFETT",
+      "chain": "solana",
+      "address": "FofZKxGv2bhNkzsaP6BWz4tv9FztPCcWaspZdSWBpump",
+      "source": "new",
+      "entry_price": 0.0002237,
+      "peak_price": 0.0002237,
+      "trailing_active": false,
+      "entry_time": "2026-12-02T00:31:00.207931+00:00",
+      "score": 91,
+      "status": "SL",
+      "api_failures": 0,
+      "current_pct": -16.54,
+      "peak_volume_m5": 12002.66,
+      "milestones_hit": [],
+      "exit_price": 0.0001867,
+      "exit_pct": -16.54,
+      "exit_time": "2026-12-02T00:37:54.711490+00:00"
     }
   ],
   "alerted": {
@@ -327354,6 +327369,7 @@
     "0xec3DE36c2052E65bC93BB37E2Cdd5174A67a6998": "2026-12-01T22:52:46.854353+00:00",
     "CJNiLiFzig6KWWVCFCBdDjUJDDzJqZWEx9u4D2BMxuPp": "2026-12-01T23:41:46.845118+00:00",
     "GeGrjnLfeHs5snvTRrVZMcHjtKbceiZ5iLa2m8Uvpump": "2026-12-01T23:42:38.224638+00:00",
-    "4bv1Vy4rsEeJJywDi4Ho59otbrG24Wj4N1KhAU3Npump": "2026-12-02T00:03:50.355295+00:00"
+    "4bv1Vy4rsEeJJywDi4Ho59otbrG24Wj4N1KhAU3Npump": "2026-12-02T00:03:50.355295+00:00",
+    "FofZKxGv2bhNkzsaP6BWz4tv9FztPCcWaspZdSWBpump": "2026-12-02T00:37:54.711490+00:00"
   }
 }
