@@ -8,23 +8,15 @@
       "address": "0x9CEc95E722B5c500939203109a43d6A829b6605a",
       "source": "new",
       "entry_price": 0.0002423,
-      "peak_price": 0.0002423,
-      "trailing_active": false,
+      "peak_price": 0.0003594,
+      "trailing_active": true,
       "entry_time": "2026-12-03T07:41:06.689311+00:00",
       "score": 86,
-      "status": "open"
-    },
-    {
-      "symbol": "MRV",
-      "chain": "robinhood",
-      "address": "0xBCc08d83dEFafd003ec20dBAB1De2bf9E9E5E880",
-      "source": "new",
-      "entry_price": 0.0001533,
-      "peak_price": 0.0001533,
-      "trailing_active": false,
-      "entry_time": "2026-12-03T07:41:08.258113+00:00",
-      "score": 59,
-      "status": "open"
+      "status": "open",
+      "api_failures": 0,
+      "current_pct": 48.33,
+      "peak_volume_m5": 219494.65,
+      "milestones_hit": []
     }
   ],
   "closed": [
@@ -312878,6 +312870,25 @@
       "exit_price": 6.272e-05,
       "exit_pct": -20.33,
       "exit_time": "2026-12-03T07:22:30.732811+00:00"
+    },
+    {
+      "symbol": "MRV",
+      "chain": "robinhood",
+      "address": "0xBCc08d83dEFafd003ec20dBAB1De2bf9E9E5E880",
+      "source": "new",
+      "entry_price": 0.0001533,
+      "peak_price": 0.0001533,
+      "trailing_active": false,
+      "entry_time": "2026-12-03T07:41:08.258113+00:00",
+      "score": 59,
+      "status": "SL",
+      "api_failures": 0,
+      "current_pct": -5.54,
+      "peak_volume_m5": 2599.8,
+      "milestones_hit": [],
+      "exit_price": 0.0001448,
+      "exit_pct": -5.54,
+      "exit_time": "2026-12-03T07:50:53.210227+00:00"
     }
   ],
   "alerted": {
@@ -328749,6 +328760,7 @@
     "kQ7vLoHAyf8PMdBY92uZMdnHyioD9kHPj66hJGz9CBD": "2026-12-03T07:03:18.327473+00:00",
     "DunRxusqQj6xrqyaTEQ55hPVNPxpzYVobpGU5JFYpump": "2026-12-03T04:35:49.407036+00:00",
     "0x21D0a1e3419D3DA0b3D7674Ab341c6ae4D267777": "2026-12-03T07:07:45.466063+00:00",
-    "0x3A472B7Fa5e735CF173e8cCC9b425D8324484e8c": "2026-12-03T07:22:30.732811+00:00"
+    "0x3A472B7Fa5e735CF173e8cCC9b425D8324484e8c": "2026-12-03T07:22:30.732811+00:00",
+    "0xBCc08d83dEFafd003ec20dBAB1De2bf9E9E5E880": "2026-12-03T07:50:53.210227+00:00"
   }
 }
