@@ -3,18 +3,6 @@
   "paused": false,
   "open": [
     {
-      "symbol": "QI",
-      "chain": "solana",
-      "address": "9xtn8md2dUVnbweTHaVGAD2TyNUayHDKHugv6H9npump",
-      "source": "new",
-      "entry_price": 0.002008,
-      "peak_price": 0.002008,
-      "trailing_active": false,
-      "entry_time": "2026-12-04T02:50:59.702654+00:00",
-      "score": 77,
-      "status": "open"
-    },
-    {
       "symbol": "Tesla Throne",
       "chain": "solana",
       "address": "xJigz831dQ32DHWWwB1hcXMgYrHDbzSRUN2D6nBpump",
@@ -24,7 +12,11 @@
       "trailing_active": false,
       "entry_time": "2026-12-04T02:51:01.827377+00:00",
       "score": 64,
-      "status": "open"
+      "status": "open",
+      "api_failures": 0,
+      "current_pct": -0.9,
+      "peak_volume_m5": 3626.78,
+      "milestones_hit": []
     }
   ],
   "closed": [
@@ -313662,6 +313654,25 @@
       "exit_price": 0.0003378,
       "exit_pct": -16.51,
       "exit_time": "2026-12-04T02:08:04.237147+00:00"
+    },
+    {
+      "symbol": "QI",
+      "chain": "solana",
+      "address": "9xtn8md2dUVnbweTHaVGAD2TyNUayHDKHugv6H9npump",
+      "source": "new",
+      "entry_price": 0.002008,
+      "peak_price": 0.002008,
+      "trailing_active": false,
+      "entry_time": "2026-12-04T02:50:59.702654+00:00",
+      "score": 77,
+      "status": "SL",
+      "api_failures": 0,
+      "current_pct": -10.11,
+      "peak_volume_m5": 79799.36,
+      "milestones_hit": [],
+      "exit_price": 0.001805,
+      "exit_pct": -10.11,
+      "exit_time": "2026-12-04T02:52:43.314633+00:00"
     }
   ],
   "alerted": {
@@ -329574,6 +329585,7 @@
     "AwkjRLtSeoJ3mjdxATSpkG2z9oW4JP9L9dheqTp2pump": "2026-12-04T01:26:59.091676+00:00",
     "0x7a128566860403B24e1CDdaB39B1aca1999CD454": "2026-12-04T01:30:51.039643+00:00",
     "0x29c3FE4d408478fC46975A49EB72cBd857DcC364": "2026-12-04T01:46:48.466815+00:00",
-    "6maAJLxiSxgu3z9CgsgVPrka5J4U4qh1xyKNBPx6pump": "2026-12-04T02:08:04.237147+00:00"
+    "6maAJLxiSxgu3z9CgsgVPrka5J4U4qh1xyKNBPx6pump": "2026-12-04T02:08:04.237147+00:00",
+    "9xtn8md2dUVnbweTHaVGAD2TyNUayHDKHugv6H9npump": "2026-12-04T02:52:43.314633+00:00"
   }
 }
