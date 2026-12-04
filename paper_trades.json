@@ -3,18 +3,6 @@
   "paused": false,
   "open": [
     {
-      "symbol": "Pean",
-      "chain": "solana",
-      "address": "AiPdDQr617q5b3h2mvMTc8McS6oRAGHQvY4qmkUMpump",
-      "source": "new",
-      "entry_price": 0.0004107,
-      "peak_price": 0.0004107,
-      "trailing_active": false,
-      "entry_time": "2026-12-04T16:41:06.021928+00:00",
-      "score": 86,
-      "status": "open"
-    },
-    {
       "symbol": "Seg",
       "chain": "solana",
       "address": "9CrNpJLFyfGqPpSdaHde7drhredCd1x37PXtemvrpump",
@@ -24,7 +12,11 @@
       "trailing_active": false,
       "entry_time": "2026-12-04T16:41:19.270540+00:00",
       "score": 74,
-      "status": "open"
+      "status": "open",
+      "api_failures": 0,
+      "current_pct": -5.21,
+      "peak_volume_m5": 8111.57,
+      "milestones_hit": []
     }
   ],
   "closed": [
@@ -313911,6 +313903,25 @@
       "exit_price": 0.0003869,
       "exit_pct": -7.46,
       "exit_time": "2026-12-04T16:26:37.075648+00:00"
+    },
+    {
+      "symbol": "Pean",
+      "chain": "solana",
+      "address": "AiPdDQr617q5b3h2mvMTc8McS6oRAGHQvY4qmkUMpump",
+      "source": "new",
+      "entry_price": 0.0004107,
+      "peak_price": 0.0004107,
+      "trailing_active": false,
+      "entry_time": "2026-12-04T16:41:06.021928+00:00",
+      "score": 86,
+      "status": "SL",
+      "api_failures": 0,
+      "current_pct": -15.7,
+      "peak_volume_m5": 32042.43,
+      "milestones_hit": [],
+      "exit_price": 0.0003462,
+      "exit_pct": -15.7,
+      "exit_time": "2026-12-04T16:43:27.556347+00:00"
     }
   ],
   "alerted": {
@@ -329836,6 +329847,7 @@
     "2XQ1n52fZkNn3k3H3DvRrQMqmmoJ2ptwZ1FQP792pump": "2026-12-04T12:04:51.431567+00:00",
     "HLXa8TgMpY2Q3FCHDRHuYteAgF12H2aeSeweSr72pump": "2026-12-04T12:54:49.405939+00:00",
     "J5vNUrUDACEN8sUByWiFVzAAmB9sawdycfxk1SXdpump": "2026-12-04T14:33:14.325732+00:00",
-    "0x020768b5654Cb59FfCFCf9421002f74e231e8741": "2026-12-04T16:26:37.075648+00:00"
+    "0x020768b5654Cb59FfCFCf9421002f74e231e8741": "2026-12-04T16:26:37.075648+00:00",
+    "AiPdDQr617q5b3h2mvMTc8McS6oRAGHQvY4qmkUMpump": "2026-12-04T16:43:27.556347+00:00"
   }
 }
