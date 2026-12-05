@@ -14,21 +14,9 @@
       "score": 87,
       "status": "open",
       "api_failures": 0,
-      "current_pct": 0.39,
+      "current_pct": -2.57,
       "peak_volume_m5": 93806.82,
       "milestones_hit": []
-    },
-    {
-      "symbol": "QESUS",
-      "chain": "solana",
-      "address": "P9RUpqaJiWdNbev9u7dHhajxtWFuqdLfg8vc7kmpump",
-      "source": "new",
-      "entry_price": 0.0005118,
-      "peak_price": 0.0005118,
-      "trailing_active": false,
-      "entry_time": "2026-12-05T03:01:09.076897+00:00",
-      "score": 86,
-      "status": "open"
     },
     {
       "symbol": "QAURA",
@@ -36,11 +24,15 @@
       "address": "DCgFwoVGQjDLHYvbwUSNar1t31RJMLk6RLzuHFW9pump",
       "source": "new",
       "entry_price": 0.0003747,
-      "peak_price": 0.0003747,
+      "peak_price": 0.0003838,
       "trailing_active": false,
       "entry_time": "2026-12-05T03:01:10.952598+00:00",
       "score": 86,
-      "status": "open"
+      "status": "open",
+      "api_failures": 0,
+      "current_pct": 2.43,
+      "peak_volume_m5": 61793.95,
+      "milestones_hit": []
     }
   ],
   "closed": [
@@ -314269,6 +314261,25 @@
       "exit_price": 0.000162,
       "exit_pct": -49.45,
       "exit_time": "2026-12-05T02:12:47.794813+00:00"
+    },
+    {
+      "symbol": "QESUS",
+      "chain": "solana",
+      "address": "P9RUpqaJiWdNbev9u7dHhajxtWFuqdLfg8vc7kmpump",
+      "source": "new",
+      "entry_price": 0.0005118,
+      "peak_price": 0.0005118,
+      "trailing_active": false,
+      "entry_time": "2026-12-05T03:01:09.076897+00:00",
+      "score": 86,
+      "status": "SL",
+      "api_failures": 0,
+      "current_pct": -16.28,
+      "peak_volume_m5": 68484.11,
+      "milestones_hit": [],
+      "exit_price": 0.0004285,
+      "exit_pct": -16.28,
+      "exit_time": "2026-12-05T03:02:14.266869+00:00"
     }
   ],
   "alerted": {
@@ -330212,6 +330223,7 @@
     "0xEeE0E365c1EC0c4195Ab4D135B17239E58E1240a": "2026-12-04T22:52:25.122749+00:00",
     "0x1C8deEC315a78d0fbd20cC84400EB025384362cB": "2026-12-05T01:08:50.331831+00:00",
     "8qaUqpEvLPLL7Yy8Qrh9U3Bm2XfQgaHRRSc3iDe7pump": "2026-12-05T01:54:49.554221+00:00",
-    "56A4As1Ed5qkzHy1oTeNnd17YbrDeWFYri4aCNNqpump": "2026-12-05T02:12:47.794813+00:00"
+    "56A4As1Ed5qkzHy1oTeNnd17YbrDeWFYri4aCNNqpump": "2026-12-05T02:12:47.794813+00:00",
+    "P9RUpqaJiWdNbev9u7dHhajxtWFuqdLfg8vc7kmpump": "2026-12-05T03:02:14.266869+00:00"
   }
 }
