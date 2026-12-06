@@ -3,18 +3,6 @@
   "paused": false,
   "open": [
     {
-      "symbol": "FAIR",
-      "chain": "solana",
-      "address": "4zQ8pKiPiSagSEg45YSNnZYbBTnsyJu3maYA6iYfair",
-      "source": "new",
-      "entry_price": 7.953e-05,
-      "peak_price": 7.953e-05,
-      "trailing_active": false,
-      "entry_time": "2026-12-06T15:41:04.253316+00:00",
-      "score": 68,
-      "status": "open"
-    },
-    {
       "symbol": "Orion",
       "chain": "robinhood",
       "address": "0x8Dd6959a87A859DA8Ffb19f3d4fec375E4883868",
@@ -24,7 +12,11 @@
       "trailing_active": false,
       "entry_time": "2026-12-06T15:41:05.680471+00:00",
       "score": 68,
-      "status": "open"
+      "status": "open",
+      "api_failures": 0,
+      "current_pct": -6.3,
+      "peak_volume_m5": 10656.12,
+      "milestones_hit": []
     }
   ],
   "closed": [
@@ -314949,6 +314941,25 @@
       "exit_price": 0.000242,
       "exit_pct": -9.6,
       "exit_time": "2026-12-06T15:35:46.020686+00:00"
+    },
+    {
+      "symbol": "FAIR",
+      "chain": "solana",
+      "address": "4zQ8pKiPiSagSEg45YSNnZYbBTnsyJu3maYA6iYfair",
+      "source": "new",
+      "entry_price": 7.953e-05,
+      "peak_price": 7.953e-05,
+      "trailing_active": false,
+      "entry_time": "2026-12-06T15:41:04.253316+00:00",
+      "score": 68,
+      "status": "SL",
+      "api_failures": 0,
+      "current_pct": -14.03,
+      "peak_volume_m5": 21899.94,
+      "milestones_hit": [],
+      "exit_price": 6.837e-05,
+      "exit_pct": -14.03,
+      "exit_time": "2026-12-06T15:42:37.928385+00:00"
     }
   ],
   "alerted": {
@@ -330927,6 +330938,7 @@
     "0xDF5eF9d9CC1230286030837736e39971B207492e": "2026-12-06T10:35:04.335867+00:00",
     "0xc85F17725C6Aa68a873339Ee07D01D020AF27777": "2026-12-06T11:14:47.772211+00:00",
     "2V1VcRwbu9qpdfApnZ8iMwX8dTjZJK8eRy55jR5Upump": "2026-12-06T15:35:46.020686+00:00",
-    "0x055a95cc3931a0cbc5ec3dbab8e453e2154843d1f3b4ff707edb0af2dba36c07": "2026-12-06T14:06:35.896411+00:00"
+    "0x055a95cc3931a0cbc5ec3dbab8e453e2154843d1f3b4ff707edb0af2dba36c07": "2026-12-06T14:06:35.896411+00:00",
+    "4zQ8pKiPiSagSEg45YSNnZYbBTnsyJu3maYA6iYfair": "2026-12-06T15:42:37.928385+00:00"
   }
 }
