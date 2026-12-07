@@ -3,18 +3,6 @@
   "paused": false,
   "open": [
     {
-      "symbol": "Poppy",
-      "chain": "solana",
-      "address": "6SjiDj8z9BrMdUCiYAYbJ4pqGM2ofpgWpKd8fuTG1qu8",
-      "source": "new",
-      "entry_price": 0.0001973,
-      "peak_price": 0.0001973,
-      "trailing_active": false,
-      "entry_time": "2026-12-07T16:10:47.174338+00:00",
-      "score": 76,
-      "status": "open"
-    },
-    {
       "symbol": "SOLVE",
       "chain": "elysium",
       "address": "0x649607c1D577D9C963e978CbCc7734c16B2320e7",
@@ -24,7 +12,11 @@
       "trailing_active": false,
       "entry_time": "2026-12-07T16:10:48.618975+00:00",
       "score": 68,
-      "status": "open"
+      "status": "open",
+      "api_failures": 0,
+      "current_pct": -2.93,
+      "peak_volume_m5": 8624.47,
+      "milestones_hit": []
     }
   ],
   "closed": [
@@ -315567,6 +315559,25 @@
       "exit_price": 0.0001303,
       "exit_pct": 42.78,
       "exit_time": "2026-12-07T15:12:06.317962+00:00"
+    },
+    {
+      "symbol": "Poppy",
+      "chain": "solana",
+      "address": "6SjiDj8z9BrMdUCiYAYbJ4pqGM2ofpgWpKd8fuTG1qu8",
+      "source": "new",
+      "entry_price": 0.0001973,
+      "peak_price": 0.0001973,
+      "trailing_active": false,
+      "entry_time": "2026-12-07T16:10:47.174338+00:00",
+      "score": 76,
+      "status": "SL",
+      "api_failures": 0,
+      "current_pct": -9.02,
+      "peak_volume_m5": 34657.6,
+      "milestones_hit": [],
+      "exit_price": 0.0001795,
+      "exit_pct": -9.02,
+      "exit_time": "2026-12-07T16:16:52.449144+00:00"
     }
   ],
   "alerted": {
@@ -331575,6 +331586,7 @@
     "0x5Dfd81F13ed0C2d589Ff90c842e4e34319615749": "2026-12-07T13:16:39.095040+00:00",
     "0xA635eaAD4cCbE224037437BAfb964098E1770197": "2026-12-07T13:33:57.537072+00:00",
     "2kZdCj3FNkezZEgeFDMjCqCW5u3SKTzEN9Ur6N1Hpump": "2026-12-07T14:23:57.771176+00:00",
-    "0x466AAA866871e466Fe75c0d1cCb6640a7976D8FE": "2026-12-07T15:12:06.317962+00:00"
+    "0x466AAA866871e466Fe75c0d1cCb6640a7976D8FE": "2026-12-07T15:12:06.317962+00:00",
+    "6SjiDj8z9BrMdUCiYAYbJ4pqGM2ofpgWpKd8fuTG1qu8": "2026-12-07T16:16:52.449144+00:00"
   }
 }
