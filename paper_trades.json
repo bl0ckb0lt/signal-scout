@@ -3,28 +3,20 @@
   "paused": false,
   "open": [
     {
-      "symbol": "SOLCAT",
-      "chain": "solana",
-      "address": "6Bz1K67hhZopPghj7oZTxMkWFR3ELzS3uouh73z6pump",
-      "source": "new",
-      "entry_price": 0.0002725,
-      "peak_price": 0.0002725,
-      "trailing_active": false,
-      "entry_time": "2026-12-07T19:00:54.942004+00:00",
-      "score": 91,
-      "status": "open"
-    },
-    {
       "symbol": "SANTAHAT",
       "chain": "solana",
       "address": "4it4auVMDWy5Bf4VhvYPhfV4LERvei5sTmyeKm5fj1Ru",
       "source": "new",
       "entry_price": 0.0003551,
-      "peak_price": 0.0003551,
+      "peak_price": 0.0003932,
       "trailing_active": false,
       "entry_time": "2026-12-07T19:00:56.895235+00:00",
       "score": 79,
-      "status": "open"
+      "status": "open",
+      "api_failures": 0,
+      "current_pct": 10.73,
+      "peak_volume_m5": 33635.96,
+      "milestones_hit": []
     }
   ],
   "closed": [
@@ -315665,6 +315657,25 @@
       "exit_price": 0.0001486,
       "exit_pct": -14.55,
       "exit_time": "2026-12-07T18:15:09.517932+00:00"
+    },
+    {
+      "symbol": "SOLCAT",
+      "chain": "solana",
+      "address": "6Bz1K67hhZopPghj7oZTxMkWFR3ELzS3uouh73z6pump",
+      "source": "new",
+      "entry_price": 0.0002725,
+      "peak_price": 0.0002725,
+      "trailing_active": false,
+      "entry_time": "2026-12-07T19:00:54.942004+00:00",
+      "score": 91,
+      "status": "SL",
+      "api_failures": 0,
+      "current_pct": -17.32,
+      "peak_volume_m5": 18364.97,
+      "milestones_hit": [],
+      "exit_price": 0.0002253,
+      "exit_pct": -17.32,
+      "exit_time": "2026-12-07T19:03:36.531112+00:00"
     }
   ],
   "alerted": {
@@ -331678,6 +331689,7 @@
     "0x649607c1D577D9C963e978CbCc7734c16B2320e7": "2026-12-07T17:01:41.455071+00:00",
     "HHu53QorzSxbzQ31rvZxh9ZhvjkoGr4UAFuYw8jXpump": "2026-12-07T17:33:23.002089+00:00",
     "0xA668f4505CDe86f6DA13B9C138b5143961242725": "2026-12-07T18:03:32.343829+00:00",
-    "0x89F52Ae3B5a28E7469A3B9Aba15448758dD4C2bb": "2026-12-07T18:15:09.517932+00:00"
+    "0x89F52Ae3B5a28E7469A3B9Aba15448758dD4C2bb": "2026-12-07T18:15:09.517932+00:00",
+    "6Bz1K67hhZopPghj7oZTxMkWFR3ELzS3uouh73z6pump": "2026-12-07T19:03:36.531112+00:00"
   }
 }
