@@ -3,18 +3,6 @@
   "paused": false,
   "open": [
     {
-      "symbol": "BITCOINER",
-      "chain": "robinhood",
-      "address": "0x60630A1C3b6da4b7700B9a2fd097E72911A30506",
-      "source": "new",
-      "entry_price": 6.889e-05,
-      "peak_price": 6.889e-05,
-      "trailing_active": false,
-      "entry_time": "2026-12-07T02:21:05.450503+00:00",
-      "score": 73,
-      "status": "open"
-    },
-    {
       "symbol": "WHITE",
       "chain": "robinhood",
       "address": "0x991186AD6F9b7E25E35fC1f60EEB3Df5f1F6aadA",
@@ -24,7 +12,11 @@
       "trailing_active": false,
       "entry_time": "2026-12-07T02:21:07.020548+00:00",
       "score": 67,
-      "status": "open"
+      "status": "open",
+      "api_failures": 0,
+      "current_pct": -2.39,
+      "peak_volume_m5": 4046.63,
+      "milestones_hit": []
     }
   ],
   "closed": [
@@ -315255,6 +315247,25 @@
       "exit_price": 0.0001876,
       "exit_pct": -15.27,
       "exit_time": "2026-12-07T01:56:23.138190+00:00"
+    },
+    {
+      "symbol": "BITCOINER",
+      "chain": "robinhood",
+      "address": "0x60630A1C3b6da4b7700B9a2fd097E72911A30506",
+      "source": "new",
+      "entry_price": 6.889e-05,
+      "peak_price": 6.889e-05,
+      "trailing_active": false,
+      "entry_time": "2026-12-07T02:21:05.450503+00:00",
+      "score": 73,
+      "status": "SL",
+      "api_failures": 0,
+      "current_pct": -12.37,
+      "peak_volume_m5": 17039.48,
+      "milestones_hit": [],
+      "exit_price": 6.037e-05,
+      "exit_pct": -12.37,
+      "exit_time": "2026-12-07T02:22:55.426661+00:00"
     }
   ],
   "alerted": {
@@ -331248,6 +331259,7 @@
     "DwG2ggYUAfjzct7cAJwZ2DszJF38btb9sHYf4bvWpump": "2026-12-07T00:52:31.248381+00:00",
     "0xBe47487792A49ea724De8c178757cf2AD30ca666": "2026-12-07T01:34:59.113397+00:00",
     "467MibxQuzAGcHPCyCrisDMkgq457Do2fR42E12qpump": "2026-12-07T01:35:44.410830+00:00",
-    "0xA67A3fec0f8405eBbFDaE6F8e3DA2d621F1F7C81": "2026-12-07T01:56:23.138190+00:00"
+    "0xA67A3fec0f8405eBbFDaE6F8e3DA2d621F1F7C81": "2026-12-07T01:56:23.138190+00:00",
+    "0x60630A1C3b6da4b7700B9a2fd097E72911A30506": "2026-12-07T02:22:55.426661+00:00"
   }
 }
