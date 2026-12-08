@@ -3,18 +3,6 @@
   "paused": false,
   "open": [
     {
-      "symbol": "Cepsey",
-      "chain": "solana",
-      "address": "59ZDQGCSnABkmSHx5WZNQ2hR1NfK5q8nFYxxMwgcpump",
-      "source": "new",
-      "entry_price": 0.0004615,
-      "peak_price": 0.0004615,
-      "trailing_active": false,
-      "entry_time": "2026-12-08T22:11:03.580496+00:00",
-      "score": 86,
-      "status": "open"
-    },
-    {
       "symbol": "RWA",
       "chain": "solana",
       "address": "HgvzPNvSUq6QPdSxcjavAwi6CHGVdH8kANqZtbWZpump",
@@ -24,7 +12,11 @@
       "trailing_active": false,
       "entry_time": "2026-12-08T22:11:05.274411+00:00",
       "score": 83,
-      "status": "open"
+      "status": "open",
+      "api_failures": 0,
+      "current_pct": -10.36,
+      "peak_volume_m5": 30287.85,
+      "milestones_hit": []
     },
     {
       "symbol": "SOTTO",
@@ -32,11 +24,15 @@
       "address": "0x4aF512645A5468aA89652e993ee4C9bA62739012",
       "source": "new",
       "entry_price": 8.202e-05,
-      "peak_price": 8.202e-05,
+      "peak_price": 8.563e-05,
       "trailing_active": false,
       "entry_time": "2026-12-08T22:11:08.668250+00:00",
       "score": 64,
-      "status": "open"
+      "status": "open",
+      "api_failures": 0,
+      "current_pct": 4.4,
+      "peak_volume_m5": 4609.81,
+      "milestones_hit": []
     }
   ],
   "closed": [
@@ -316472,6 +316468,25 @@
       "exit_price": 0.0007609,
       "exit_pct": 0.48,
       "exit_time": "2026-12-08T22:02:58.876549+00:00"
+    },
+    {
+      "symbol": "Cepsey",
+      "chain": "solana",
+      "address": "59ZDQGCSnABkmSHx5WZNQ2hR1NfK5q8nFYxxMwgcpump",
+      "source": "new",
+      "entry_price": 0.0004615,
+      "peak_price": 0.0004615,
+      "trailing_active": false,
+      "entry_time": "2026-12-08T22:11:03.580496+00:00",
+      "score": 86,
+      "status": "SL",
+      "api_failures": 0,
+      "current_pct": -14.56,
+      "peak_volume_m5": 22042.52,
+      "milestones_hit": [],
+      "exit_price": 0.0003943,
+      "exit_pct": -14.56,
+      "exit_time": "2026-12-08T22:12:00.560264+00:00"
     }
   ],
   "alerted": {
@@ -332524,6 +332539,7 @@
     "0x75d08021F1A22ed2e7aDe7FE391144F354162158": "2026-12-08T19:25:58.619571+00:00",
     "0x5EdB67b35266f13AF7fEFFE995df4b90faBcb932": "2026-12-08T20:13:39.758385+00:00",
     "4yEyTEr63Xmfgpe6NergWTZvXyzxLhDmKHwukheewxKA": "2026-12-08T21:52:16.758736+00:00",
-    "BqAxNGA9h6Aib8ByZTg4tre3v98iH3vijMceF568pump": "2026-12-08T22:02:58.876549+00:00"
+    "BqAxNGA9h6Aib8ByZTg4tre3v98iH3vijMceF568pump": "2026-12-08T22:02:58.876549+00:00",
+    "59ZDQGCSnABkmSHx5WZNQ2hR1NfK5q8nFYxxMwgcpump": "2026-12-08T22:12:00.560264+00:00"
   }
 }
