@@ -1,36 +1,7 @@
 {
   "last_update_id": 146423266,
   "paused": false,
-  "open": [
-    {
-      "symbol": "RWA",
-      "chain": "solana",
-      "address": "HgvzPNvSUq6QPdSxcjavAwi6CHGVdH8kANqZtbWZpump",
-      "source": "new",
-      "entry_price": 0.0001844,
-      "peak_price": 0.0001907,
-      "trailing_active": false,
-      "entry_time": "2026-12-08T22:11:05.274411+00:00",
-      "score": 83,
-      "status": "open",
-      "api_failures": 0,
-      "current_pct": 3.42,
-      "peak_volume_m5": 33212.2,
-      "milestones_hit": []
-    },
-    {
-      "symbol": "SI",
-      "chain": "solana",
-      "address": "J1CZoX5MAuyhrakEvXjKwRspV4yQNFW2BfTCXn3jpump",
-      "source": "new",
-      "entry_price": 0.0007601,
-      "peak_price": 0.0007601,
-      "trailing_active": false,
-      "entry_time": "2026-12-08T22:21:12.473093+00:00",
-      "score": 95,
-      "status": "open"
-    }
-  ],
+  "open": [],
   "closed": [
     {
       "symbol": "PIC",
@@ -316502,6 +316473,44 @@
       "exit_price": 7.545e-05,
       "exit_pct": -8.01,
       "exit_time": "2026-12-08T22:16:24.239497+00:00"
+    },
+    {
+      "symbol": "RWA",
+      "chain": "solana",
+      "address": "HgvzPNvSUq6QPdSxcjavAwi6CHGVdH8kANqZtbWZpump",
+      "source": "new",
+      "entry_price": 0.0001844,
+      "peak_price": 0.0001907,
+      "trailing_active": false,
+      "entry_time": "2026-12-08T22:11:05.274411+00:00",
+      "score": 83,
+      "status": "SL",
+      "api_failures": 0,
+      "current_pct": -21.37,
+      "peak_volume_m5": 33212.2,
+      "milestones_hit": [],
+      "exit_price": 0.000145,
+      "exit_pct": -21.37,
+      "exit_time": "2026-12-08T22:22:27.136348+00:00"
+    },
+    {
+      "symbol": "SI",
+      "chain": "solana",
+      "address": "J1CZoX5MAuyhrakEvXjKwRspV4yQNFW2BfTCXn3jpump",
+      "source": "new",
+      "entry_price": 0.0007601,
+      "peak_price": 0.0007601,
+      "trailing_active": false,
+      "entry_time": "2026-12-08T22:21:12.473093+00:00",
+      "score": 95,
+      "status": "SL",
+      "api_failures": 0,
+      "current_pct": -20.43,
+      "peak_volume_m5": 93654.03,
+      "milestones_hit": [],
+      "exit_price": 0.0006048,
+      "exit_pct": -20.43,
+      "exit_time": "2026-12-08T22:22:27.809408+00:00"
     }
   ],
   "alerted": {
@@ -332556,6 +332565,8 @@
     "4yEyTEr63Xmfgpe6NergWTZvXyzxLhDmKHwukheewxKA": "2026-12-08T21:52:16.758736+00:00",
     "BqAxNGA9h6Aib8ByZTg4tre3v98iH3vijMceF568pump": "2026-12-08T22:02:58.876549+00:00",
     "59ZDQGCSnABkmSHx5WZNQ2hR1NfK5q8nFYxxMwgcpump": "2026-12-08T22:12:00.560264+00:00",
-    "0x4aF512645A5468aA89652e993ee4C9bA62739012": "2026-12-08T22:16:24.239497+00:00"
+    "0x4aF512645A5468aA89652e993ee4C9bA62739012": "2026-12-08T22:16:24.239497+00:00",
+    "HgvzPNvSUq6QPdSxcjavAwi6CHGVdH8kANqZtbWZpump": "2026-12-08T22:22:27.136348+00:00",
+    "J1CZoX5MAuyhrakEvXjKwRspV4yQNFW2BfTCXn3jpump": "2026-12-08T22:22:27.809408+00:00"
   }
 }
