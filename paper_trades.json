@@ -8,23 +8,17 @@
       "address": "9djms1XRzFfGYBbZAnBKHtFHemJtmat9DDq2N4rZpump",
       "source": "new",
       "entry_price": 0.0003871,
-      "peak_price": 0.0003871,
-      "trailing_active": false,
+      "peak_price": 0.0006171,
+      "trailing_active": true,
       "entry_time": "2026-12-08T22:30:52.923110+00:00",
       "score": 78,
-      "status": "open"
-    },
-    {
-      "symbol": "RUMORS",
-      "chain": "solana",
-      "address": "CV8u678L71xAv21rGRjnaxvXkHsXvsb99w8z1NCNpump",
-      "source": "new",
-      "entry_price": 0.0001881,
-      "peak_price": 0.0001881,
-      "trailing_active": false,
-      "entry_time": "2026-12-08T22:30:56.895727+00:00",
-      "score": 76,
-      "status": "open"
+      "status": "open",
+      "api_failures": 0,
+      "current_pct": 59.42,
+      "peak_volume_m5": 13900.78,
+      "milestones_hit": [
+        50
+      ]
     }
   ],
   "closed": [
@@ -316536,6 +316530,25 @@
       "exit_price": 0.0006048,
       "exit_pct": -20.43,
       "exit_time": "2026-12-08T22:22:27.809408+00:00"
+    },
+    {
+      "symbol": "RUMORS",
+      "chain": "solana",
+      "address": "CV8u678L71xAv21rGRjnaxvXkHsXvsb99w8z1NCNpump",
+      "source": "new",
+      "entry_price": 0.0001881,
+      "peak_price": 0.0001881,
+      "trailing_active": false,
+      "entry_time": "2026-12-08T22:30:56.895727+00:00",
+      "score": 76,
+      "status": "SL",
+      "api_failures": 0,
+      "current_pct": -10.15,
+      "peak_volume_m5": 43098.01,
+      "milestones_hit": [],
+      "exit_price": 0.000169,
+      "exit_pct": -10.15,
+      "exit_time": "2026-12-08T22:34:13.252486+00:00"
     }
   ],
   "alerted": {
@@ -332592,6 +332605,7 @@
     "59ZDQGCSnABkmSHx5WZNQ2hR1NfK5q8nFYxxMwgcpump": "2026-12-08T22:12:00.560264+00:00",
     "0x4aF512645A5468aA89652e993ee4C9bA62739012": "2026-12-08T22:16:24.239497+00:00",
     "HgvzPNvSUq6QPdSxcjavAwi6CHGVdH8kANqZtbWZpump": "2026-12-08T22:22:27.136348+00:00",
-    "J1CZoX5MAuyhrakEvXjKwRspV4yQNFW2BfTCXn3jpump": "2026-12-08T22:22:27.809408+00:00"
+    "J1CZoX5MAuyhrakEvXjKwRspV4yQNFW2BfTCXn3jpump": "2026-12-08T22:22:27.809408+00:00",
+    "CV8u678L71xAv21rGRjnaxvXkHsXvsb99w8z1NCNpump": "2026-12-08T22:34:13.252486+00:00"
   }
 }
