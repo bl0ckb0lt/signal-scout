@@ -8,27 +8,17 @@
       "address": "4PxWnEtHfBQMpgT69feDEyXurfTmXR9ueXxGAkbgpump",
       "source": "new",
       "entry_price": 0.0001438,
-      "peak_price": 0.0002137,
+      "peak_price": 0.0002176,
       "trailing_active": true,
       "entry_time": "2026-12-10T03:50:58.730810+00:00",
       "score": 68,
       "status": "open",
       "api_failures": 0,
-      "current_pct": 48.61,
+      "current_pct": 51.32,
       "peak_volume_m5": 73117.66,
-      "milestones_hit": []
-    },
-    {
-      "symbol": "QEPE",
-      "chain": "robinhood",
-      "address": "0x6F361D547c0a9568b12638013d2EFf5e7Fc3A4Fc",
-      "source": "new",
-      "entry_price": 0.0003013,
-      "peak_price": 0.0003013,
-      "trailing_active": false,
-      "entry_time": "2026-12-10T04:01:00.648982+00:00",
-      "score": 77,
-      "status": "open"
+      "milestones_hit": [
+        50
+      ]
     }
   ],
   "closed": [
@@ -317348,6 +317338,25 @@
       "exit_price": 0.0001504,
       "exit_pct": -14.93,
       "exit_time": "2026-12-10T03:47:27.903140+00:00"
+    },
+    {
+      "symbol": "QEPE",
+      "chain": "robinhood",
+      "address": "0x6F361D547c0a9568b12638013d2EFf5e7Fc3A4Fc",
+      "source": "new",
+      "entry_price": 0.0003013,
+      "peak_price": 0.0003013,
+      "trailing_active": false,
+      "entry_time": "2026-12-10T04:01:00.648982+00:00",
+      "score": 77,
+      "status": "SL",
+      "api_failures": 0,
+      "current_pct": -22.04,
+      "peak_volume_m5": 34326.99,
+      "milestones_hit": [],
+      "exit_price": 0.0002349,
+      "exit_pct": -22.04,
+      "exit_time": "2026-12-10T04:03:30.953567+00:00"
     }
   ],
   "alerted": {
@@ -333444,6 +333453,7 @@
     "3imyW46ZTYeCzYgppZFuA3yErDtc49h3sGriWbhkpump": "2026-12-10T00:33:59.364836+00:00",
     "BqZdzpWsvwh8DExu1f8T3vKqayKJisnjy63pYRQdvBj3": "2026-12-10T02:12:55.175209+00:00",
     "0xf5E244a9DD9f394a368241f96269CddEB2e837E8": "2026-12-10T03:25:23.933244+00:00",
-    "0xB8283aCfba48E953a2Eb8C9E0844EEc753c06b8d": "2026-12-10T03:47:27.903140+00:00"
+    "0xB8283aCfba48E953a2Eb8C9E0844EEc753c06b8d": "2026-12-10T03:47:27.903140+00:00",
+    "0x6F361D547c0a9568b12638013d2EFf5e7Fc3A4Fc": "2026-12-10T04:03:30.953567+00:00"
   }
 }
