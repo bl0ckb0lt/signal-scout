@@ -3,28 +3,20 @@
   "paused": false,
   "open": [
     {
-      "symbol": "qrBTC",
-      "chain": "solana",
-      "address": "8Pxu2hGvvpfrDkCMYor4Psa2iWzQJMLvH3TGXQbupump",
-      "source": "new",
-      "entry_price": 0.0005356,
-      "peak_price": 0.0005356,
-      "trailing_active": false,
-      "entry_time": "2026-12-10T18:11:06.474012+00:00",
-      "score": 85,
-      "status": "open"
-    },
-    {
       "symbol": "Mittens",
       "chain": "solana",
       "address": "2TcJspWadRgsTnMjsRar13Z8bkYbCBv4f5dcmT1tpump",
       "source": "new",
       "entry_price": 0.0001922,
-      "peak_price": 0.0001922,
+      "peak_price": 0.0001959,
       "trailing_active": false,
       "entry_time": "2026-12-10T18:11:08.342712+00:00",
       "score": 83,
-      "status": "open"
+      "status": "open",
+      "api_failures": 0,
+      "current_pct": 1.93,
+      "peak_volume_m5": 21878.16,
+      "milestones_hit": []
     }
   ],
   "closed": [
@@ -317709,6 +317701,25 @@
       "exit_price": 0.0001471,
       "exit_pct": -9.42,
       "exit_time": "2026-12-10T18:02:59.123853+00:00"
+    },
+    {
+      "symbol": "qrBTC",
+      "chain": "solana",
+      "address": "8Pxu2hGvvpfrDkCMYor4Psa2iWzQJMLvH3TGXQbupump",
+      "source": "new",
+      "entry_price": 0.0005356,
+      "peak_price": 0.0005356,
+      "trailing_active": false,
+      "entry_time": "2026-12-10T18:11:06.474012+00:00",
+      "score": 85,
+      "status": "SL",
+      "api_failures": 0,
+      "current_pct": -14.02,
+      "peak_volume_m5": 123573.04,
+      "milestones_hit": [],
+      "exit_price": 0.0004605,
+      "exit_pct": -14.02,
+      "exit_time": "2026-12-10T18:12:24.602607+00:00"
     }
   ],
   "alerted": {
@@ -333824,6 +333835,7 @@
     "HbmFLqgZyX3Lh5Ycd7dSw19nVhEn1fjn21p1i463pump": "2026-12-10T17:52:03.710140+00:00",
     "5EvEufqrXMHktjVvsZEG1RJPq13tTJvrxvCqRATgpump": "2026-12-10T17:56:58.165469+00:00",
     "4y9vKsAbgB4nZNQ8s2QxWm5BVN4hPexvhAFK56UPpump": "2026-12-10T18:02:01.347684+00:00",
-    "3YNDYpysnYbp3CshKGqTiajs9NkZzb8wvkr9JiHXpump": "2026-12-10T18:02:59.123853+00:00"
+    "3YNDYpysnYbp3CshKGqTiajs9NkZzb8wvkr9JiHXpump": "2026-12-10T18:02:59.123853+00:00",
+    "8Pxu2hGvvpfrDkCMYor4Psa2iWzQJMLvH3TGXQbupump": "2026-12-10T18:12:24.602607+00:00"
   }
 }
