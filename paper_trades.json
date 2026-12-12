@@ -8,23 +8,15 @@
       "address": "GnMvvqet8JCJKfdx9TqFkCd6HEyAmVBUqcsYsFvgpump",
       "source": "new",
       "entry_price": 0.0003536,
-      "peak_price": 0.0003536,
+      "peak_price": 0.0003538,
       "trailing_active": false,
       "entry_time": "2026-12-12T01:51:00.557001+00:00",
       "score": 78,
-      "status": "open"
-    },
-    {
-      "symbol": "METH",
-      "chain": "solana",
-      "address": "2enanS4thZH5N4R93gfQdHGjp2Jkikte3JG9Zj4NbETH",
-      "source": "boost",
-      "entry_price": 0.0001458,
-      "peak_price": 0.0001458,
-      "trailing_active": false,
-      "entry_time": "2026-12-12T01:51:05.089559+00:00",
-      "score": 69,
-      "status": "open"
+      "status": "open",
+      "api_failures": 0,
+      "current_pct": 0.06,
+      "peak_volume_m5": 5743.08,
+      "milestones_hit": []
     }
   ],
   "closed": [
@@ -318530,6 +318522,25 @@
       "exit_price": 0.0001698,
       "exit_pct": -20.39,
       "exit_time": "2026-12-12T01:42:41.891502+00:00"
+    },
+    {
+      "symbol": "METH",
+      "chain": "solana",
+      "address": "2enanS4thZH5N4R93gfQdHGjp2Jkikte3JG9Zj4NbETH",
+      "source": "boost",
+      "entry_price": 0.0001458,
+      "peak_price": 0.0001458,
+      "trailing_active": false,
+      "entry_time": "2026-12-12T01:51:05.089559+00:00",
+      "score": 69,
+      "status": "SL",
+      "api_failures": 0,
+      "current_pct": -8.3,
+      "peak_volume_m5": 3694.79,
+      "milestones_hit": [],
+      "exit_price": 0.0001337,
+      "exit_pct": -8.3,
+      "exit_time": "2026-12-12T01:52:26.219565+00:00"
     }
   ],
   "alerted": {
@@ -334687,6 +334698,7 @@
     "0x91f228fcC48304bd57b77fD33CD130F438c458b6": "2026-12-12T01:26:35.597097+00:00",
     "0x93b7213d6F1925565E313BC9A50cC9f5e151D834": "2026-12-12T01:32:27.424762+00:00",
     "0x52E1DAC72eC4fB3b16A17C99DE04b89671498809": "2026-12-12T01:36:50.100274+00:00",
-    "0x52E76fD3DFdF22F060C5f19C4da929394660DdCA": "2026-12-12T01:42:41.891502+00:00"
+    "0x52E76fD3DFdF22F060C5f19C4da929394660DdCA": "2026-12-12T01:42:41.891502+00:00",
+    "2enanS4thZH5N4R93gfQdHGjp2Jkikte3JG9Zj4NbETH": "2026-12-12T01:52:26.219565+00:00"
   }
 }
