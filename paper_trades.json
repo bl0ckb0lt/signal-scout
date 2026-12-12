@@ -3,22 +3,6 @@
   "paused": false,
   "open": [
     {
-      "symbol": "STATUS",
-      "chain": "ethereum",
-      "address": "0x32BD5bAE13951AC9A0ce5a292228aeC2879b8A49",
-      "source": "boost",
-      "entry_price": 0.000953,
-      "peak_price": 0.001004,
-      "trailing_active": false,
-      "entry_time": "2026-12-12T19:31:02.214679+00:00",
-      "score": 80,
-      "status": "open",
-      "api_failures": 0,
-      "current_pct": 5.35,
-      "peak_volume_m5": 1383.9,
-      "milestones_hit": []
-    },
-    {
       "symbol": "CALYPSO",
       "chain": "ethereum",
       "address": "0x35f5C6996Fb022eb349F8FeDE28AEA266a235876",
@@ -30,8 +14,8 @@
       "score": 79,
       "status": "open",
       "api_failures": 0,
-      "current_pct": 22.53,
-      "peak_volume_m5": 4815.3,
+      "current_pct": 20.6,
+      "peak_volume_m5": 5089.18,
       "milestones_hit": []
     }
   ],
@@ -318826,6 +318810,25 @@
       "exit_price": 7.531e-05,
       "exit_pct": -14.64,
       "exit_time": "2026-12-12T19:51:33.910545+00:00"
+    },
+    {
+      "symbol": "STATUS",
+      "chain": "ethereum",
+      "address": "0x32BD5bAE13951AC9A0ce5a292228aeC2879b8A49",
+      "source": "boost",
+      "entry_price": 0.000953,
+      "peak_price": 0.001007,
+      "trailing_active": false,
+      "entry_time": "2026-12-12T19:31:02.214679+00:00",
+      "score": 80,
+      "status": "VOL_DECAY",
+      "api_failures": 0,
+      "current_pct": 5.67,
+      "peak_volume_m5": 1383.9,
+      "milestones_hit": [],
+      "exit_price": 0.001007,
+      "exit_pct": 5.67,
+      "exit_time": "2026-12-12T20:03:39.775389+00:00"
     }
   ],
   "alerted": {
@@ -334998,6 +335001,7 @@
     "0x727016853a948e95d60A9DB35ddF49E129dE7777": "2026-12-12T13:23:54.955069+00:00",
     "0x410E500d169C00a42EC296c74F5F60E5f6439d17": "2026-12-12T16:49:58.436238+00:00",
     "0x7fAce61afaDb3Dd0e5A6726710DD67c2fDA2564f": "2026-12-12T18:38:02.137520+00:00",
-    "0x4950682B13C074abB7B9ed1C3d4aa991a2eb7777": "2026-12-12T19:51:33.910545+00:00"
+    "0x4950682B13C074abB7B9ed1C3d4aa991a2eb7777": "2026-12-12T19:51:33.910545+00:00",
+    "0x32BD5bAE13951AC9A0ce5a292228aeC2879b8A49": "2026-12-12T20:03:39.775389+00:00"
   }
 }
