@@ -3,28 +3,20 @@
   "paused": false,
   "open": [
     {
-      "symbol": "FRENS",
-      "chain": "solana",
-      "address": "E1xPujss771TsCU8Fntvi1Ca9RGSWuaZtoJTYMbQpump",
-      "source": "new",
-      "entry_price": 0.0001779,
-      "peak_price": 0.0001779,
-      "trailing_active": false,
-      "entry_time": "2026-12-15T02:50:52.300248+00:00",
-      "score": 77,
-      "status": "open"
-    },
-    {
       "symbol": "H1N1",
       "chain": "robinhood",
       "address": "0x3CAbb53b9471380b6cF2df313E6D903794Ab4F6E",
       "source": "new",
       "entry_price": 0.0001102,
-      "peak_price": 0.0001102,
+      "peak_price": 0.0001189,
       "trailing_active": false,
       "entry_time": "2026-12-15T02:50:53.665295+00:00",
       "score": 63,
-      "status": "open"
+      "status": "open",
+      "api_failures": 0,
+      "current_pct": 7.89,
+      "peak_volume_m5": 17602.39,
+      "milestones_hit": []
     }
   ],
   "closed": [
@@ -320325,6 +320317,25 @@
       "exit_price": 0.000151,
       "exit_pct": -10.81,
       "exit_time": "2026-12-15T02:02:50.721318+00:00"
+    },
+    {
+      "symbol": "FRENS",
+      "chain": "solana",
+      "address": "E1xPujss771TsCU8Fntvi1Ca9RGSWuaZtoJTYMbQpump",
+      "source": "new",
+      "entry_price": 0.0001779,
+      "peak_price": 0.0001779,
+      "trailing_active": false,
+      "entry_time": "2026-12-15T02:50:52.300248+00:00",
+      "score": 77,
+      "status": "SL",
+      "api_failures": 0,
+      "current_pct": -11.64,
+      "peak_volume_m5": 11773.78,
+      "milestones_hit": [],
+      "exit_price": 0.0001572,
+      "exit_pct": -11.64,
+      "exit_time": "2026-12-15T02:57:02.015833+00:00"
     }
   ],
   "alerted": {
@@ -336571,6 +336582,7 @@
     "Ary73sgj15mLkebtYr3hHCcu9q3FHt46eYudTwJNpump": "2026-12-15T00:38:13.866003+00:00",
     "0xfFDaa581fE70695708f81d5235627B30937c5EE8": "2026-12-15T01:42:34.913116+00:00",
     "0xfAc6e9c5297c74992467a6b74E9bf1496626Cdde": "2026-12-15T01:42:35.801551+00:00",
-    "8FaDLCNcAhaXX56ExXn3FKvNavN9y8q3UDbMmFg2pump": "2026-12-15T02:02:50.721318+00:00"
+    "8FaDLCNcAhaXX56ExXn3FKvNavN9y8q3UDbMmFg2pump": "2026-12-15T02:02:50.721318+00:00",
+    "E1xPujss771TsCU8Fntvi1Ca9RGSWuaZtoJTYMbQpump": "2026-12-15T02:57:02.015833+00:00"
   }
 }
