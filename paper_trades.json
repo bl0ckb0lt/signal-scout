@@ -14,7 +14,7 @@
       "score": 72,
       "status": "open",
       "api_failures": 0,
-      "current_pct": 1.91,
+      "current_pct": -8.66,
       "peak_volume_m5": 11849.2,
       "milestones_hit": []
     },
@@ -28,7 +28,11 @@
       "trailing_active": false,
       "entry_time": "2026-12-16T20:11:08.254813+00:00",
       "score": 83,
-      "status": "open"
+      "status": "open",
+      "api_failures": 0,
+      "current_pct": -1.97,
+      "peak_volume_m5": 23674.41,
+      "milestones_hit": []
     },
     {
       "symbol": "GALAXYCOIN",
@@ -36,23 +40,17 @@
       "address": "0xa745DB7Bb834E22f9B8CF8A44737ce8C43f37777",
       "source": "new",
       "entry_price": 0.0001212,
-      "peak_price": 0.0001212,
-      "trailing_active": false,
+      "peak_price": 0.0001947,
+      "trailing_active": true,
       "entry_time": "2026-12-16T20:11:13.268458+00:00",
       "score": 82,
-      "status": "open"
-    },
-    {
-      "symbol": "ASSTRA",
-      "chain": "solana",
-      "address": "9XoRJNkmc5zQ1BvZdQU8jMTj2UA6uYJmH728AYTopump",
-      "source": "new",
-      "entry_price": 0.0001139,
-      "peak_price": 0.0001139,
-      "trailing_active": false,
-      "entry_time": "2026-12-16T20:11:18.726292+00:00",
-      "score": 63,
-      "status": "open"
+      "status": "open",
+      "api_failures": 0,
+      "current_pct": 60.64,
+      "peak_volume_m5": 17806.96,
+      "milestones_hit": [
+        50
+      ]
     }
   ],
   "closed": [
@@ -321157,6 +321155,25 @@
       "exit_price": 0.0001081,
       "exit_pct": -12.82,
       "exit_time": "2026-12-16T20:02:54.292906+00:00"
+    },
+    {
+      "symbol": "ASSTRA",
+      "chain": "solana",
+      "address": "9XoRJNkmc5zQ1BvZdQU8jMTj2UA6uYJmH728AYTopump",
+      "source": "new",
+      "entry_price": 0.0001139,
+      "peak_price": 0.0001139,
+      "trailing_active": false,
+      "entry_time": "2026-12-16T20:11:18.726292+00:00",
+      "score": 63,
+      "status": "SL",
+      "api_failures": 0,
+      "current_pct": -13.42,
+      "peak_volume_m5": 87737.59,
+      "milestones_hit": [],
+      "exit_price": 9.862e-05,
+      "exit_pct": -13.42,
+      "exit_time": "2026-12-16T20:14:11.219798+00:00"
     }
   ],
   "alerted": {
@@ -337443,6 +337460,7 @@
     "EJoG4mp1UFo5aaiuuW8Y9MVHgNYbPReqd7fUanNZpump": "2026-12-16T19:21:50.380177+00:00",
     "0x59B7a63d54F8677e913F204ccCCa9270E299DF33": "2026-12-16T19:37:24.617074+00:00",
     "0x49966c09341957669Dcd21532a3f891f3C6fFFFf": "2026-12-16T20:01:53.476975+00:00",
-    "jHT5o1s9yMBgjfeGEUAsVxfmLDN6YBKtTL5eMJCpump": "2026-12-16T20:02:54.292906+00:00"
+    "jHT5o1s9yMBgjfeGEUAsVxfmLDN6YBKtTL5eMJCpump": "2026-12-16T20:02:54.292906+00:00",
+    "9XoRJNkmc5zQ1BvZdQU8jMTj2UA6uYJmH728AYTopump": "2026-12-16T20:14:11.219798+00:00"
   }
 }
