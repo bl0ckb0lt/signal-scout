@@ -3,40 +3,20 @@
   "paused": false,
   "open": [
     {
-      "symbol": "TOYS",
-      "chain": "solana",
-      "address": "JAup4CEo5oRvFdEaLQY55cfV7j1SGZAMFtMSfyPipump",
-      "source": "new",
-      "entry_price": 0.0002071,
-      "peak_price": 0.0002071,
-      "trailing_active": false,
-      "entry_time": "2026-12-17T20:51:41.358180+00:00",
-      "score": 83,
-      "status": "open"
-    },
-    {
       "symbol": "PEJAK",
       "chain": "ethereum",
       "address": "0xf32520025bCF0111331ca1c3706b12c3aDaEDc6f",
       "source": "new",
       "entry_price": 0.0001438,
-      "peak_price": 0.0001438,
+      "peak_price": 0.0001497,
       "trailing_active": false,
       "entry_time": "2026-12-17T20:51:43.420258+00:00",
       "score": 71,
-      "status": "open"
-    },
-    {
-      "symbol": "\u5584\u7ef5\u7ef5",
-      "chain": "bsc",
-      "address": "0xc6A401336B38319844e445eed27e763060C37777",
-      "source": "new",
-      "entry_price": 0.0001772,
-      "peak_price": 0.0001772,
-      "trailing_active": false,
-      "entry_time": "2026-12-17T20:51:45.206104+00:00",
-      "score": 68,
-      "status": "open"
+      "status": "open",
+      "api_failures": 0,
+      "current_pct": 4.1,
+      "peak_volume_m5": 1317.93,
+      "milestones_hit": []
     }
   ],
   "closed": [
@@ -321550,6 +321530,44 @@
       "exit_price": 0.0001493,
       "exit_pct": -18.99,
       "exit_time": "2026-12-17T19:54:40.168594+00:00"
+    },
+    {
+      "symbol": "TOYS",
+      "chain": "solana",
+      "address": "JAup4CEo5oRvFdEaLQY55cfV7j1SGZAMFtMSfyPipump",
+      "source": "new",
+      "entry_price": 0.0002071,
+      "peak_price": 0.0002071,
+      "trailing_active": false,
+      "entry_time": "2026-12-17T20:51:41.358180+00:00",
+      "score": 83,
+      "status": "SL",
+      "api_failures": 0,
+      "current_pct": -25.93,
+      "peak_volume_m5": 13823.64,
+      "milestones_hit": [],
+      "exit_price": 0.0001534,
+      "exit_pct": -25.93,
+      "exit_time": "2026-12-17T20:52:48.612689+00:00"
+    },
+    {
+      "symbol": "\u5584\u7ef5\u7ef5",
+      "chain": "bsc",
+      "address": "0xc6A401336B38319844e445eed27e763060C37777",
+      "source": "new",
+      "entry_price": 0.0001772,
+      "peak_price": 0.0001772,
+      "trailing_active": false,
+      "entry_time": "2026-12-17T20:51:45.206104+00:00",
+      "score": 68,
+      "status": "SL",
+      "api_failures": 0,
+      "current_pct": -20.71,
+      "peak_volume_m5": 39127.91,
+      "milestones_hit": [],
+      "exit_price": 0.0001405,
+      "exit_pct": -20.71,
+      "exit_time": "2026-12-17T20:52:49.824100+00:00"
     }
   ],
   "alerted": {
@@ -337856,6 +337874,8 @@
     "0xBf9bbdcCA34FF3EdF640ced2d78Cc1B02b2382a9": "2026-12-17T17:09:04.594813+00:00",
     "0x2e03d955728174C7Fe6551A8042d27Db9b5c11Bb": "2026-12-17T17:21:52.853978+00:00",
     "0x3dDeEA73A656cB789d5cD70f292071b14e9D8579": "2026-12-17T18:19:27.460879+00:00",
-    "0xFb89B1D4D1fc22B9796654053AA33BE01fCB5434": "2026-12-17T19:54:40.168594+00:00"
+    "0xFb89B1D4D1fc22B9796654053AA33BE01fCB5434": "2026-12-17T19:54:40.168594+00:00",
+    "JAup4CEo5oRvFdEaLQY55cfV7j1SGZAMFtMSfyPipump": "2026-12-17T20:52:48.612689+00:00",
+    "0xc6A401336B38319844e445eed27e763060C37777": "2026-12-17T20:52:49.824100+00:00"
   }
 }
