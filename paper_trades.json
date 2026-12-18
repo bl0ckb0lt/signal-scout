@@ -3,28 +3,20 @@
   "paused": false,
   "open": [
     {
-      "symbol": "Retail",
-      "chain": "solana",
-      "address": "iXvfZqbUFh4T2zsb3ht5zVByXpLVEVaMszQzosqpump",
-      "source": "new",
-      "entry_price": 0.0001773,
-      "peak_price": 0.0001773,
-      "trailing_active": false,
-      "entry_time": "2026-12-18T19:51:03.901736+00:00",
-      "score": 83,
-      "status": "open"
-    },
-    {
       "symbol": "CLANKER",
       "chain": "solana",
       "address": "A3HidKag8V5DsFPHEfFHzr1jmx3RBzyLHV9N8G7ypump",
       "source": "new",
       "entry_price": 0.0001444,
-      "peak_price": 0.0001444,
-      "trailing_active": false,
+      "peak_price": 0.0001734,
+      "trailing_active": true,
       "entry_time": "2026-12-18T19:51:06.911151+00:00",
       "score": 63,
-      "status": "open"
+      "status": "open",
+      "api_failures": 0,
+      "current_pct": 20.08,
+      "peak_volume_m5": 62884.18,
+      "milestones_hit": []
     }
   ],
   "closed": [
@@ -321804,6 +321796,25 @@
       "exit_price": 0.000141,
       "exit_pct": -5.5,
       "exit_time": "2026-12-18T19:39:25.433890+00:00"
+    },
+    {
+      "symbol": "Retail",
+      "chain": "solana",
+      "address": "iXvfZqbUFh4T2zsb3ht5zVByXpLVEVaMszQzosqpump",
+      "source": "new",
+      "entry_price": 0.0001773,
+      "peak_price": 0.0001773,
+      "trailing_active": false,
+      "entry_time": "2026-12-18T19:51:03.901736+00:00",
+      "score": 83,
+      "status": "SL",
+      "api_failures": 0,
+      "current_pct": -21.94,
+      "peak_volume_m5": 50175.83,
+      "milestones_hit": [],
+      "exit_price": 0.0001384,
+      "exit_pct": -21.94,
+      "exit_time": "2026-12-18T19:52:15.437031+00:00"
     }
   ],
   "alerted": {
@@ -338124,6 +338135,7 @@
     "CPDSosiow8g8WDneQbEsp6zdsQWrM2uhLomBDi3Fpump": "2026-12-18T18:13:23.754739+00:00",
     "6RmDL8XbpvLvG8sraFDD4ugnRNPVkbyUtW5QNN5ipump": "2026-12-18T18:37:32.584269+00:00",
     "0xa36cA3686e7ba91A21b136AC5aCfF664c0a2f4AD": "2026-12-18T19:27:10.224404+00:00",
-    "0x4128984cB968Be2f8864F5b44221B960659BaE9E": "2026-12-18T19:39:25.433890+00:00"
+    "0x4128984cB968Be2f8864F5b44221B960659BaE9E": "2026-12-18T19:39:25.433890+00:00",
+    "iXvfZqbUFh4T2zsb3ht5zVByXpLVEVaMszQzosqpump": "2026-12-18T19:52:15.437031+00:00"
   }
 }
