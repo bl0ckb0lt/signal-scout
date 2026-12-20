@@ -3,28 +3,20 @@
   "paused": false,
   "open": [
     {
-      "symbol": "AGI",
-      "chain": "robinhood",
-      "address": "0x76c518725C72fd16De29CEC68A58367E99355085",
-      "source": "new",
-      "entry_price": 0.0001141,
-      "peak_price": 0.0001141,
-      "trailing_active": false,
-      "entry_time": "2026-12-20T02:11:05.158020+00:00",
-      "score": 79,
-      "status": "open"
-    },
-    {
       "symbol": "LOLCOIN",
       "chain": "solana",
       "address": "6feQWtVcnx96As3P5Ry2vv5r7TFVbN7vuBbBfHHWETCH",
       "source": "new",
       "entry_price": 0.0001051,
-      "peak_price": 0.0001051,
+      "peak_price": 0.0001174,
       "trailing_active": false,
       "entry_time": "2026-12-20T02:11:07.032162+00:00",
       "score": 68,
-      "status": "open"
+      "status": "open",
+      "api_failures": 0,
+      "current_pct": 11.7,
+      "peak_volume_m5": 23775.15,
+      "milestones_hit": []
     }
   ],
   "closed": [
@@ -322823,6 +322815,25 @@
       "exit_price": 0.0003116,
       "exit_pct": 49.45,
       "exit_time": "2026-12-20T02:02:36.569145+00:00"
+    },
+    {
+      "symbol": "AGI",
+      "chain": "robinhood",
+      "address": "0x76c518725C72fd16De29CEC68A58367E99355085",
+      "source": "new",
+      "entry_price": 0.0001141,
+      "peak_price": 0.0001141,
+      "trailing_active": false,
+      "entry_time": "2026-12-20T02:11:05.158020+00:00",
+      "score": 79,
+      "status": "SL",
+      "api_failures": 0,
+      "current_pct": -15.85,
+      "peak_volume_m5": 6169.68,
+      "milestones_hit": [],
+      "exit_price": 9.601e-05,
+      "exit_pct": -15.85,
+      "exit_time": "2026-12-20T02:15:01.399054+00:00"
     }
   ],
   "alerted": {
@@ -339194,6 +339205,7 @@
     "5V9ATsr78UaZzGxyhvifduHAUuxTmfG3mMLB7ghwpump": "2026-12-20T01:10:15.216021+00:00",
     "0x7F6212b46dDe466c27997913C8012f0D6f21B5c1": "2026-12-20T01:42:48.213349+00:00",
     "0xaEA1E27563DF7C77A1d040c5d305beB42cD9b7b9": "2026-12-20T01:46:06.162713+00:00",
-    "GF3XUJD3cCBjBW48mC9m6sNfYGjBHDaPFG9Ae6yWpump": "2026-12-20T02:02:36.569145+00:00"
+    "GF3XUJD3cCBjBW48mC9m6sNfYGjBHDaPFG9Ae6yWpump": "2026-12-20T02:02:36.569145+00:00",
+    "0x76c518725C72fd16De29CEC68A58367E99355085": "2026-12-20T02:15:01.399054+00:00"
   }
 }
