@@ -3,28 +3,20 @@
   "paused": false,
   "open": [
     {
-      "symbol": "PEPIUS",
-      "chain": "ethereum",
-      "address": "0x7F6212b46dDe466c27997913C8012f0D6f21B5c1",
-      "source": "new",
-      "entry_price": 0.0001557,
-      "peak_price": 0.0001557,
-      "trailing_active": false,
-      "entry_time": "2026-12-20T01:41:04.476433+00:00",
-      "score": 78,
-      "status": "open"
-    },
-    {
       "symbol": "Pincer1",
       "chain": "robinhood",
       "address": "0xaEA1E27563DF7C77A1d040c5d305beB42cD9b7b9",
       "source": "new",
       "entry_price": 5.689e-05,
-      "peak_price": 5.689e-05,
+      "peak_price": 6.068e-05,
       "trailing_active": false,
       "entry_time": "2026-12-20T01:41:06.056190+00:00",
       "score": 68,
-      "status": "open"
+      "status": "open",
+      "api_failures": 0,
+      "current_pct": 6.66,
+      "peak_volume_m5": 17352.92,
+      "milestones_hit": []
     }
   ],
   "closed": [
@@ -322764,6 +322756,25 @@
       "exit_price": 0.0004143,
       "exit_pct": -14.44,
       "exit_time": "2026-12-20T01:35:24.907074+00:00"
+    },
+    {
+      "symbol": "PEPIUS",
+      "chain": "ethereum",
+      "address": "0x7F6212b46dDe466c27997913C8012f0D6f21B5c1",
+      "source": "new",
+      "entry_price": 0.0001557,
+      "peak_price": 0.0001557,
+      "trailing_active": false,
+      "entry_time": "2026-12-20T01:41:04.476433+00:00",
+      "score": 78,
+      "status": "SL",
+      "api_failures": 0,
+      "current_pct": -21.26,
+      "peak_volume_m5": 10227.39,
+      "milestones_hit": [],
+      "exit_price": 0.0001226,
+      "exit_pct": -21.26,
+      "exit_time": "2026-12-20T01:42:48.213349+00:00"
     }
   ],
   "alerted": {
@@ -339132,6 +339143,7 @@
     "0x255bBc836FE1271fCde3422972A80229B9b682BF": "2026-12-20T00:42:20.511825+00:00",
     "EyA6CRknJtAASQnP4U3Kst2KoxQpSzcYfvzygGYopump": "2026-12-20T00:43:23.693626+00:00",
     "42fEcC8RE3XeZTsm7LNxcqeNiaSffRbQfRt26FQ1pump": "2026-12-20T01:05:08.448292+00:00",
-    "5V9ATsr78UaZzGxyhvifduHAUuxTmfG3mMLB7ghwpump": "2026-12-20T01:10:15.216021+00:00"
+    "5V9ATsr78UaZzGxyhvifduHAUuxTmfG3mMLB7ghwpump": "2026-12-20T01:10:15.216021+00:00",
+    "0x7F6212b46dDe466c27997913C8012f0D6f21B5c1": "2026-12-20T01:42:48.213349+00:00"
   }
 }
