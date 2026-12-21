@@ -3,28 +3,20 @@
   "paused": false,
   "open": [
     {
-      "symbol": "PUMPC",
-      "chain": "solana",
-      "address": "DjpztkH1iwZzDyV6XV43evLY8qNmVjmACWpr8kJkpump",
-      "source": "new",
-      "entry_price": 0.0001445,
-      "peak_price": 0.0001445,
-      "trailing_active": false,
-      "entry_time": "2026-12-21T19:41:05.819386+00:00",
-      "score": 73,
-      "status": "open"
-    },
-    {
       "symbol": "NINE",
       "chain": "robinhood",
       "address": "0x2DEb84D9a44a02EbcC6dbc9c2758019A85577777",
       "source": "new",
       "entry_price": 9.071e-05,
-      "peak_price": 9.071e-05,
-      "trailing_active": false,
+      "peak_price": 0.0001226,
+      "trailing_active": true,
       "entry_time": "2026-12-21T19:41:08.903397+00:00",
       "score": 59,
-      "status": "open"
+      "status": "open",
+      "api_failures": 0,
+      "current_pct": 35.16,
+      "peak_volume_m5": 2419.02,
+      "milestones_hit": []
     }
   ],
   "closed": [
@@ -323783,6 +323775,25 @@
       "exit_price": 0.0001394,
       "exit_pct": -19.09,
       "exit_time": "2026-12-21T19:23:09.350481+00:00"
+    },
+    {
+      "symbol": "PUMPC",
+      "chain": "solana",
+      "address": "DjpztkH1iwZzDyV6XV43evLY8qNmVjmACWpr8kJkpump",
+      "source": "new",
+      "entry_price": 0.0001445,
+      "peak_price": 0.0001445,
+      "trailing_active": false,
+      "entry_time": "2026-12-21T19:41:05.819386+00:00",
+      "score": 73,
+      "status": "SL",
+      "api_failures": 0,
+      "current_pct": -97.53,
+      "peak_volume_m5": 36980.19,
+      "milestones_hit": [],
+      "exit_price": 3.569e-06,
+      "exit_pct": -97.53,
+      "exit_time": "2026-12-21T19:48:54.841390+00:00"
     }
   ],
   "alerted": {
@@ -340203,6 +340214,7 @@
     "0x402B82B2C058d1cC247798Cc58DF01a3285376C6": "2026-12-21T18:56:02.327538+00:00",
     "0x778274c50718c89CD8AFb73c811e7edd4B3e382E": "2026-12-21T19:07:45.090351+00:00",
     "0x671A05FC004e7c334D80a33CB3B9B63480e1C8Ee": "2026-12-21T19:12:26.086683+00:00",
-    "AuDPZWVbs7cbeB8q3zCoDpNrKNyvRndLf2UzS2A9pump": "2026-12-21T19:23:09.350481+00:00"
+    "AuDPZWVbs7cbeB8q3zCoDpNrKNyvRndLf2UzS2A9pump": "2026-12-21T19:23:09.350481+00:00",
+    "DjpztkH1iwZzDyV6XV43evLY8qNmVjmACWpr8kJkpump": "2026-12-21T19:48:54.841390+00:00"
   }
 }
