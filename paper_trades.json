@@ -14,21 +14,9 @@
       "score": 85,
       "status": "open",
       "api_failures": 0,
-      "current_pct": 7.43,
+      "current_pct": 6.46,
       "peak_volume_m5": 53020.69,
       "milestones_hit": []
-    },
-    {
-      "symbol": "Dariowa",
-      "chain": "solana",
-      "address": "Gw9xJG3sUqYY91bLxv1HubPHQKiEGDd1oqoYiqPDpump",
-      "source": "new",
-      "entry_price": 0.0001978,
-      "peak_price": 0.0001978,
-      "trailing_active": false,
-      "entry_time": "2026-12-21T00:01:19.863944+00:00",
-      "score": 91,
-      "status": "open"
     },
     {
       "symbol": "SCLAUDE",
@@ -40,7 +28,11 @@
       "trailing_active": false,
       "entry_time": "2026-12-21T00:01:21.907985+00:00",
       "score": 86,
-      "status": "open"
+      "status": "open",
+      "api_failures": 0,
+      "current_pct": -9.58,
+      "peak_volume_m5": 12324.01,
+      "milestones_hit": []
     }
   ],
   "closed": [
@@ -323282,6 +323274,25 @@
       "exit_price": 0.0001078,
       "exit_pct": -8.57,
       "exit_time": "2026-12-20T23:22:39.649867+00:00"
+    },
+    {
+      "symbol": "Dariowa",
+      "chain": "solana",
+      "address": "Gw9xJG3sUqYY91bLxv1HubPHQKiEGDd1oqoYiqPDpump",
+      "source": "new",
+      "entry_price": 0.0001978,
+      "peak_price": 0.0001978,
+      "trailing_active": false,
+      "entry_time": "2026-12-21T00:01:19.863944+00:00",
+      "score": 91,
+      "status": "SL",
+      "api_failures": 0,
+      "current_pct": -18.66,
+      "peak_volume_m5": 11484.81,
+      "milestones_hit": [],
+      "exit_price": 0.0001609,
+      "exit_pct": -18.66,
+      "exit_time": "2026-12-21T00:04:59.622302+00:00"
     }
   ],
   "alerted": {
@@ -339675,6 +339686,7 @@
     "0xf695599FbeEB00D9baAEb0C3a71866749716488F": "2026-12-20T22:32:54.723084+00:00",
     "0x06699676714865597dcf720426207E1C0630e2FF": "2026-12-20T22:34:02.153903+00:00",
     "0x48041f42f403dBB5deF3Da39F03f444fdF89C3B2": "2026-12-20T22:55:51.036921+00:00",
-    "0xF9E5e0Ed4dCb663D3914F0Dbc6F431B3eA53c285": "2026-12-20T23:22:39.649867+00:00"
+    "0xF9E5e0Ed4dCb663D3914F0Dbc6F431B3eA53c285": "2026-12-20T23:22:39.649867+00:00",
+    "Gw9xJG3sUqYY91bLxv1HubPHQKiEGDd1oqoYiqPDpump": "2026-12-21T00:04:59.622302+00:00"
   }
 }
