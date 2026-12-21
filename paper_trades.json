@@ -8,23 +8,15 @@
       "address": "5TS8b4q7WrTJMUPLZFSGXz4MnAVY5PxHYWFYDsu8pump",
       "source": "new",
       "entry_price": 0.000266,
-      "peak_price": 0.000266,
+      "peak_price": 0.0002662,
       "trailing_active": false,
       "entry_time": "2026-12-21T00:51:08.665352+00:00",
       "score": 82,
-      "status": "open"
-    },
-    {
-      "symbol": "daughter",
-      "chain": "robinhood",
-      "address": "0x8833533c01c113d79a5B505f9e405C08f3860469",
-      "source": "new",
-      "entry_price": 0.0002255,
-      "peak_price": 0.0002255,
-      "trailing_active": false,
-      "entry_time": "2026-12-21T00:51:10.221042+00:00",
-      "score": 72,
-      "status": "open"
+      "status": "open",
+      "api_failures": 0,
+      "current_pct": 0.08,
+      "peak_volume_m5": 2495.91,
+      "milestones_hit": []
     }
   ],
   "closed": [
@@ -323323,6 +323315,25 @@
       "exit_price": 0.0002472,
       "exit_pct": -2.91,
       "exit_time": "2026-12-21T00:24:56.356076+00:00"
+    },
+    {
+      "symbol": "daughter",
+      "chain": "robinhood",
+      "address": "0x8833533c01c113d79a5B505f9e405C08f3860469",
+      "source": "new",
+      "entry_price": 0.0002255,
+      "peak_price": 0.0002255,
+      "trailing_active": false,
+      "entry_time": "2026-12-21T00:51:10.221042+00:00",
+      "score": 72,
+      "status": "SL",
+      "api_failures": 0,
+      "current_pct": -13.57,
+      "peak_volume_m5": 28015.28,
+      "milestones_hit": [],
+      "exit_price": 0.0001949,
+      "exit_pct": -13.57,
+      "exit_time": "2026-12-21T00:54:10.239298+00:00"
     }
   ],
   "alerted": {
@@ -339719,6 +339730,7 @@
     "0xF9E5e0Ed4dCb663D3914F0Dbc6F431B3eA53c285": "2026-12-20T23:22:39.649867+00:00",
     "Gw9xJG3sUqYY91bLxv1HubPHQKiEGDd1oqoYiqPDpump": "2026-12-21T00:04:59.622302+00:00",
     "BRCgfoHZxkqcayiL9BBCmPZp7sGCYRWJMBg5xKehpump": "2026-12-21T00:10:40.516829+00:00",
-    "7mYmWMVN53AyMfCVTf73W1GKFPyRzVmP7fd6xnxzpump": "2026-12-21T00:24:56.356076+00:00"
+    "7mYmWMVN53AyMfCVTf73W1GKFPyRzVmP7fd6xnxzpump": "2026-12-21T00:24:56.356076+00:00",
+    "0x8833533c01c113d79a5B505f9e405C08f3860469": "2026-12-21T00:54:10.239298+00:00"
   }
 }
