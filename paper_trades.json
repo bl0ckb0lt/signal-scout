@@ -3,18 +3,6 @@
   "paused": false,
   "open": [
     {
-      "symbol": "CTOLY",
-      "chain": "solana",
-      "address": "BvnFCzJ9w99Kbopsax2YGNSeqGJyWXaptkouQBQ1pump",
-      "source": "new",
-      "entry_price": 0.0001672,
-      "peak_price": 0.0001672,
-      "trailing_active": false,
-      "entry_time": "2026-12-21T15:30:58.219042+00:00",
-      "score": 81,
-      "status": "open"
-    },
-    {
       "symbol": "\u5c4e\u5e01",
       "chain": "bsc",
       "address": "0x5175Eda29877384Ac7BedD93F86154c4D59E7777",
@@ -24,7 +12,11 @@
       "trailing_active": false,
       "entry_time": "2026-12-21T15:31:00.109380+00:00",
       "score": 74,
-      "status": "open"
+      "status": "open",
+      "api_failures": 0,
+      "current_pct": -2.4,
+      "peak_volume_m5": 2284.52,
+      "milestones_hit": []
     }
   ],
   "closed": [
@@ -323631,6 +323623,25 @@
       "exit_price": 0.0002727,
       "exit_pct": 50.5,
       "exit_time": "2026-12-21T13:31:57.500242+00:00"
+    },
+    {
+      "symbol": "CTOLY",
+      "chain": "solana",
+      "address": "BvnFCzJ9w99Kbopsax2YGNSeqGJyWXaptkouQBQ1pump",
+      "source": "new",
+      "entry_price": 0.0001672,
+      "peak_price": 0.0001672,
+      "trailing_active": false,
+      "entry_time": "2026-12-21T15:30:58.219042+00:00",
+      "score": 81,
+      "status": "SL",
+      "api_failures": 0,
+      "current_pct": -18.18,
+      "peak_volume_m5": 79148.52,
+      "milestones_hit": [],
+      "exit_price": 0.0001368,
+      "exit_pct": -18.18,
+      "exit_time": "2026-12-21T15:32:05.833784+00:00"
     }
   ],
   "alerted": {
@@ -340043,6 +340054,7 @@
     "cZ7ARPpd7snNJYURci5MjL1GTadjAKXHANpybFfpump": "2026-12-21T09:35:44.922847+00:00",
     "0x08813Be7c5bB674bdFD6FEADAA6429cdC89D7777": "2026-12-21T09:52:32.854870+00:00",
     "0x345BdC03De5F4Deb953ab85A1851eDBD9c207777": "2026-12-21T12:14:55.367827+00:00",
-    "0x0Dc346D026A3a0c8e7fdea982B37FbeC1f555Bd3": "2026-12-21T13:31:57.500242+00:00"
+    "0x0Dc346D026A3a0c8e7fdea982B37FbeC1f555Bd3": "2026-12-21T13:31:57.500242+00:00",
+    "BvnFCzJ9w99Kbopsax2YGNSeqGJyWXaptkouQBQ1pump": "2026-12-21T15:32:05.833784+00:00"
   }
 }
