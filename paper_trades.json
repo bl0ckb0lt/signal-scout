@@ -3,18 +3,6 @@
   "paused": false,
   "open": [
     {
-      "symbol": "FINE",
-      "chain": "ethereum",
-      "address": "0xd19BBdb9b99Ef1f85cF343772AA4156d3C7B7A97",
-      "source": "new",
-      "entry_price": 0.0001418,
-      "peak_price": 0.0001418,
-      "trailing_active": false,
-      "entry_time": "2026-12-22T20:31:04.662571+00:00",
-      "score": 83,
-      "status": "open"
-    },
-    {
       "symbol": "INKY",
       "chain": "ink",
       "address": "0x5b4a505c5CD2122c7BAAfb98D36506AB067E8e50",
@@ -24,7 +12,11 @@
       "trailing_active": false,
       "entry_time": "2026-12-22T20:31:06.160465+00:00",
       "score": 69,
-      "status": "open"
+      "status": "open",
+      "api_failures": 0,
+      "current_pct": -2.42,
+      "peak_volume_m5": 11879.62,
+      "milestones_hit": []
     }
   ],
   "closed": [
@@ -324455,6 +324447,25 @@
       "exit_price": 6.011e-05,
       "exit_pct": 35.26,
       "exit_time": "2026-12-22T20:20:33.415194+00:00"
+    },
+    {
+      "symbol": "FINE",
+      "chain": "ethereum",
+      "address": "0xd19BBdb9b99Ef1f85cF343772AA4156d3C7B7A97",
+      "source": "new",
+      "entry_price": 0.0001418,
+      "peak_price": 0.0001418,
+      "trailing_active": false,
+      "entry_time": "2026-12-22T20:31:04.662571+00:00",
+      "score": 83,
+      "status": "SL",
+      "api_failures": 0,
+      "current_pct": -26.02,
+      "peak_volume_m5": 9155.12,
+      "milestones_hit": [],
+      "exit_price": 0.0001049,
+      "exit_pct": -26.02,
+      "exit_time": "2026-12-22T20:35:53.499948+00:00"
     }
   ],
   "alerted": {
@@ -340910,6 +340921,7 @@
     "5zqj7o6umSxDA5DK9UZGed66W63hgtwMEVGNM8Ykpump": "2026-12-22T18:02:59.005483+00:00",
     "F1GWmp725bKSEuMkc2sqiMyrzR3WqdbsGsmYoR1mpump": "2026-12-22T18:31:56.550015+00:00",
     "0xe2e14C10DD69F399C814247879D9F16dbd0C9D1a": "2026-12-22T19:31:51.756703+00:00",
-    "0x5e83005AF5D13D1b90A427C9A33EB0451F7cDcb6": "2026-12-22T20:20:33.415194+00:00"
+    "0x5e83005AF5D13D1b90A427C9A33EB0451F7cDcb6": "2026-12-22T20:20:33.415194+00:00",
+    "0xd19BBdb9b99Ef1f85cF343772AA4156d3C7B7A97": "2026-12-22T20:35:53.499948+00:00"
   }
 }
