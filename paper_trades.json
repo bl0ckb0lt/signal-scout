@@ -1,32 +1,7 @@
 {
   "last_update_id": 146423266,
   "paused": false,
-  "open": [
-    {
-      "symbol": "humanso",
-      "chain": "solana",
-      "address": "7bRLMFnPFr6knHUbq9PhUMrXGtbf2nap97h1GUeQpump",
-      "source": "new",
-      "entry_price": 0.0002539,
-      "peak_price": 0.0002539,
-      "trailing_active": false,
-      "entry_time": "2026-12-23T17:31:12.212496+00:00",
-      "score": 76,
-      "status": "open"
-    },
-    {
-      "symbol": "QUANT",
-      "chain": "ethereum",
-      "address": "0xD3455003AeBe83c8E9B1810cC0BbCCeDDDE23471",
-      "source": "new",
-      "entry_price": 0.0001349,
-      "peak_price": 0.0001349,
-      "trailing_active": false,
-      "entry_time": "2026-12-23T17:31:13.894488+00:00",
-      "score": 64,
-      "status": "open"
-    }
-  ],
+  "open": [],
   "closed": [
     {
       "symbol": "PIC",
@@ -325111,6 +325086,44 @@
       "exit_price": 0.0001412,
       "exit_pct": -10.12,
       "exit_time": "2026-12-23T16:32:29.125476+00:00"
+    },
+    {
+      "symbol": "humanso",
+      "chain": "solana",
+      "address": "7bRLMFnPFr6knHUbq9PhUMrXGtbf2nap97h1GUeQpump",
+      "source": "new",
+      "entry_price": 0.0002539,
+      "peak_price": 0.0002539,
+      "trailing_active": false,
+      "entry_time": "2026-12-23T17:31:12.212496+00:00",
+      "score": 76,
+      "status": "SL",
+      "api_failures": 0,
+      "current_pct": -10.2,
+      "peak_volume_m5": 94394.71,
+      "milestones_hit": [],
+      "exit_price": 0.000228,
+      "exit_pct": -10.2,
+      "exit_time": "2026-12-23T17:33:30.726429+00:00"
+    },
+    {
+      "symbol": "QUANT",
+      "chain": "ethereum",
+      "address": "0xD3455003AeBe83c8E9B1810cC0BbCCeDDDE23471",
+      "source": "new",
+      "entry_price": 0.0001349,
+      "peak_price": 0.0001349,
+      "trailing_active": false,
+      "entry_time": "2026-12-23T17:31:13.894488+00:00",
+      "score": 64,
+      "status": "SL",
+      "api_failures": 0,
+      "current_pct": -11.27,
+      "peak_volume_m5": 13523.91,
+      "milestones_hit": [],
+      "exit_price": 0.0001197,
+      "exit_pct": -11.27,
+      "exit_time": "2026-12-23T17:33:31.480434+00:00"
     }
   ],
   "alerted": {
@@ -341600,6 +341613,8 @@
     "HKNk6jczhr4DqX3V1iY5H5JgTa3CK2vPn2mDPANn4TM4": "2026-12-23T14:13:53.994262+00:00",
     "CyUCqup5nzXtQzV2i5SKa5ah7213WgUB3UFau2gEdudT": "2026-12-23T14:53:06.085161+00:00",
     "A1LcKsSxCCPhLwgiHt9zWisJLAxnTFCF2h6UPePDpump": "2026-12-23T16:05:50.027054+00:00",
-    "CziP3ZbhdEpqDzD3WrzrQiMG3bsT8B11kHboxz3jpump": "2026-12-23T16:32:29.125476+00:00"
+    "CziP3ZbhdEpqDzD3WrzrQiMG3bsT8B11kHboxz3jpump": "2026-12-23T16:32:29.125476+00:00",
+    "7bRLMFnPFr6knHUbq9PhUMrXGtbf2nap97h1GUeQpump": "2026-12-23T17:33:30.726429+00:00",
+    "0xD3455003AeBe83c8E9B1810cC0BbCCeDDDE23471": "2026-12-23T17:33:31.480434+00:00"
   }
 }
