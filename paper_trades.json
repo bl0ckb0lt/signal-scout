@@ -8,23 +8,15 @@
       "address": "dtnW33eVqxCNvt3cFTHe6hYWmBwPyHtjnwdQ6Cjpump",
       "source": "new",
       "entry_price": 0.0001951,
-      "peak_price": 0.0001951,
-      "trailing_active": false,
+      "peak_price": 0.0002281,
+      "trailing_active": true,
       "entry_time": "2026-12-26T19:01:17.312377+00:00",
       "score": 78,
-      "status": "open"
-    },
-    {
-      "symbol": "FRIED",
-      "chain": "solana",
-      "address": "Ef15LCcLDPmu3UGDHpJC12ytnfKMWBuaTD3FtgmZpump",
-      "source": "new",
-      "entry_price": 0.0001987,
-      "peak_price": 0.0001987,
-      "trailing_active": false,
-      "entry_time": "2026-12-26T19:01:19.557328+00:00",
-      "score": 77,
-      "status": "open"
+      "status": "open",
+      "api_failures": 0,
+      "current_pct": 16.91,
+      "peak_volume_m5": 36608.4,
+      "milestones_hit": []
     }
   ],
   "closed": [
@@ -326951,6 +326943,25 @@
       "exit_price": 0.0002763,
       "exit_pct": 77.23,
       "exit_time": "2026-12-26T18:12:40.770559+00:00"
+    },
+    {
+      "symbol": "FRIED",
+      "chain": "solana",
+      "address": "Ef15LCcLDPmu3UGDHpJC12ytnfKMWBuaTD3FtgmZpump",
+      "source": "new",
+      "entry_price": 0.0001987,
+      "peak_price": 0.0001987,
+      "trailing_active": false,
+      "entry_time": "2026-12-26T19:01:19.557328+00:00",
+      "score": 77,
+      "status": "SL",
+      "api_failures": 0,
+      "current_pct": -18.12,
+      "peak_volume_m5": 79937.05,
+      "milestones_hit": [],
+      "exit_price": 0.0001627,
+      "exit_pct": -18.12,
+      "exit_time": "2026-12-26T19:03:01.914486+00:00"
     }
   ],
   "alerted": {
@@ -343531,6 +343542,7 @@
     "Dmbdo5JHdF3i1KRK9M5RiEZ4NtxaCPKHfqBHYmHppump": "2026-12-26T12:43:49.886574+00:00",
     "0x06455cC1Eed863f23f49D43916c2a5aaf0175a8c": "2026-12-26T13:44:49.418359+00:00",
     "AHAsanvQ4MmWPKdTpiY3rCRPU7JejMfC3SFeqZCAtech": "2026-12-26T15:26:25.026407+00:00",
-    "9DmmqVkxZwVo1wSgc9o6tvZoYcsC3eo3X8M8LJzWpump": "2026-12-26T18:12:40.770559+00:00"
+    "9DmmqVkxZwVo1wSgc9o6tvZoYcsC3eo3X8M8LJzWpump": "2026-12-26T18:12:40.770559+00:00",
+    "Ef15LCcLDPmu3UGDHpJC12ytnfKMWBuaTD3FtgmZpump": "2026-12-26T19:03:01.914486+00:00"
   }
 }
