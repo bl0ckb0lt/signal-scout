@@ -19,18 +19,6 @@
       "milestones_hit": []
     },
     {
-      "symbol": "JellyStocks",
-      "chain": "solana",
-      "address": "4nmCqF3MP2pD5t8WJnv3DU2UxA2hL3AwHhRqGfCHpump",
-      "source": "boost",
-      "entry_price": 0.0009111,
-      "peak_price": 0.0009111,
-      "trailing_active": false,
-      "entry_time": "2026-12-26T01:41:21.824781+00:00",
-      "score": 90,
-      "status": "open"
-    },
-    {
       "symbol": "Pepe++",
       "chain": "solana",
       "address": "B47DbJqBipHYEVUfhTiRaa8huYAaAHbnYWEvcpLLpump",
@@ -40,7 +28,11 @@
       "trailing_active": false,
       "entry_time": "2026-12-26T01:41:23.433345+00:00",
       "score": 78,
-      "status": "open"
+      "status": "open",
+      "api_failures": 0,
+      "current_pct": -6.34,
+      "peak_volume_m5": 35665.45,
+      "milestones_hit": []
     }
   ],
   "closed": [
@@ -326713,6 +326705,25 @@
       "exit_price": 0.0001338,
       "exit_pct": -5.51,
       "exit_time": "2026-12-26T01:17:02.210677+00:00"
+    },
+    {
+      "symbol": "JellyStocks",
+      "chain": "solana",
+      "address": "4nmCqF3MP2pD5t8WJnv3DU2UxA2hL3AwHhRqGfCHpump",
+      "source": "boost",
+      "entry_price": 0.0009111,
+      "peak_price": 0.0009111,
+      "trailing_active": false,
+      "entry_time": "2026-12-26T01:41:21.824781+00:00",
+      "score": 90,
+      "status": "SL",
+      "api_failures": 0,
+      "current_pct": -21.08,
+      "peak_volume_m5": 99700.38,
+      "milestones_hit": [],
+      "exit_price": 0.000719,
+      "exit_pct": -21.08,
+      "exit_time": "2026-12-26T01:42:41.642939+00:00"
     }
   ],
   "alerted": {
@@ -343280,6 +343291,7 @@
     "0xd99B79a3c0d8778aFE72e973b1Ac5ab6812e7777": "2026-12-25T21:18:04.138981+00:00",
     "0x81D6c0d6938937987027001853c74E5D3a60bC51": "2026-12-25T23:09:24.634271+00:00",
     "Hg49fZCemYB3uSuHyaD3fWeLP6TANdNXa1ke4cLSGx4S": "2026-12-26T01:02:52.229122+00:00",
-    "FLweqpDc9sFvPTksDo5kcotVfSvBovADH4bGQGFHpump": "2026-12-26T01:17:02.210677+00:00"
+    "FLweqpDc9sFvPTksDo5kcotVfSvBovADH4bGQGFHpump": "2026-12-26T01:17:02.210677+00:00",
+    "4nmCqF3MP2pD5t8WJnv3DU2UxA2hL3AwHhRqGfCHpump": "2026-12-26T01:42:41.642939+00:00"
   }
 }
