@@ -3,28 +3,20 @@
   "paused": false,
   "open": [
     {
-      "symbol": "Liberator",
-      "chain": "solana",
-      "address": "DsMShNXCkb9LTiEqBsZ3n4M4mesh7w6BTvBaXrLgpump",
-      "source": "new",
-      "entry_price": 0.0001628,
-      "peak_price": 0.0001628,
-      "trailing_active": false,
-      "entry_time": "2026-12-28T23:31:04.091589+00:00",
-      "score": 78,
-      "status": "open"
-    },
-    {
       "symbol": "UNRESTRICTED",
       "chain": "solana",
       "address": "J5FdtLgXQGs8vBQN9RojwtZbj3GWyNDu1VongQ1tpump",
       "source": "new",
       "entry_price": 0.0001683,
-      "peak_price": 0.0001683,
-      "trailing_active": false,
+      "peak_price": 0.00021,
+      "trailing_active": true,
       "entry_time": "2026-12-28T23:31:07.460428+00:00",
       "score": 72,
-      "status": "open"
+      "status": "open",
+      "api_failures": 0,
+      "current_pct": 24.78,
+      "peak_volume_m5": 72994.16,
+      "milestones_hit": []
     }
   ],
   "closed": [
@@ -328163,6 +328155,25 @@
       "exit_price": 0.000148,
       "exit_pct": -8.59,
       "exit_time": "2026-12-28T23:17:58.699085+00:00"
+    },
+    {
+      "symbol": "Liberator",
+      "chain": "solana",
+      "address": "DsMShNXCkb9LTiEqBsZ3n4M4mesh7w6BTvBaXrLgpump",
+      "source": "new",
+      "entry_price": 0.0001628,
+      "peak_price": 0.0001628,
+      "trailing_active": false,
+      "entry_time": "2026-12-28T23:31:04.091589+00:00",
+      "score": 78,
+      "status": "SL",
+      "api_failures": 0,
+      "current_pct": -6.76,
+      "peak_volume_m5": 3523.94,
+      "milestones_hit": [],
+      "exit_price": 0.0001518,
+      "exit_pct": -6.76,
+      "exit_time": "2026-12-28T23:36:06.598831+00:00"
     }
   ],
   "alerted": {
@@ -344805,6 +344816,7 @@
     "0x4a99cF1a11E04cDcEC11350Ff2e7e36f77C78f0F": "2026-12-28T22:02:08.974086+00:00",
     "0x909e5687E5F92C4C3f786F5c5193C55C09B0AfE9": "2026-12-28T22:12:54.401747+00:00",
     "65CeyjZxWkvCAoES5yLThqsLfuhpyFaUdTnLdEqHpump": "2026-12-28T22:32:03.472396+00:00",
-    "5LtyufBm7UZiqURbKRNPSHjTBvtRjgF1kXuHxLGBpump": "2026-12-28T23:17:58.699085+00:00"
+    "5LtyufBm7UZiqURbKRNPSHjTBvtRjgF1kXuHxLGBpump": "2026-12-28T23:17:58.699085+00:00",
+    "DsMShNXCkb9LTiEqBsZ3n4M4mesh7w6BTvBaXrLgpump": "2026-12-28T23:36:06.598831+00:00"
   }
 }
