@@ -3,28 +3,20 @@
   "paused": false,
   "open": [
     {
-      "symbol": "PQC",
-      "chain": "solana",
-      "address": "EE9tNsaUG7R1puWzM928yh243Tb34ySQNSag4r7tpump",
-      "source": "new",
-      "entry_price": 0.0001915,
-      "peak_price": 0.0001915,
-      "trailing_active": false,
-      "entry_time": "2026-12-28T21:51:12.611854+00:00",
-      "score": 78,
-      "status": "open"
-    },
-    {
       "symbol": "GOPINU",
       "chain": "robinhood",
       "address": "0x4a99cF1a11E04cDcEC11350Ff2e7e36f77C78f0F",
       "source": "new",
       "entry_price": 5.688e-07,
-      "peak_price": 5.688e-07,
+      "peak_price": 6.521e-07,
       "trailing_active": false,
       "entry_time": "2026-12-28T21:51:14.181921+00:00",
       "score": 68,
-      "status": "open"
+      "status": "open",
+      "api_failures": 0,
+      "current_pct": 14.64,
+      "peak_volume_m5": 22171.23,
+      "milestones_hit": []
     }
   ],
   "closed": [
@@ -328066,6 +328058,25 @@
       "exit_price": 0.0001739,
       "exit_pct": 4.38,
       "exit_time": "2026-12-28T19:34:52.784858+00:00"
+    },
+    {
+      "symbol": "PQC",
+      "chain": "solana",
+      "address": "EE9tNsaUG7R1puWzM928yh243Tb34ySQNSag4r7tpump",
+      "source": "new",
+      "entry_price": 0.0001915,
+      "peak_price": 0.0001915,
+      "trailing_active": false,
+      "entry_time": "2026-12-28T21:51:12.611854+00:00",
+      "score": 78,
+      "status": "SL",
+      "api_failures": 0,
+      "current_pct": -16.61,
+      "peak_volume_m5": 9337.32,
+      "milestones_hit": [],
+      "exit_price": 0.0001597,
+      "exit_pct": -16.61,
+      "exit_time": "2026-12-28T21:53:14.485898+00:00"
     }
   ],
   "alerted": {
@@ -344703,6 +344714,7 @@
     "0x20cC33852C454F1310B8f902Fca7f2C52963b283": "2026-12-28T18:46:08.622109+00:00",
     "J6h9mua2Nszm3ZCUJU1EnSfUZ48yiYxKxcdnHShMxASC": "2026-12-28T18:46:52.848381+00:00",
     "0xCA520eE3975954fef138617Eb5d168D1bb265E1F": "2026-12-28T19:22:08.169067+00:00",
-    "4M5WLqzWPMmRvn6P7wv765qwiN7RocEyY1Rc9Ka9pump": "2026-12-28T19:34:52.784858+00:00"
+    "4M5WLqzWPMmRvn6P7wv765qwiN7RocEyY1Rc9Ka9pump": "2026-12-28T19:34:52.784858+00:00",
+    "EE9tNsaUG7R1puWzM928yh243Tb34ySQNSag4r7tpump": "2026-12-28T21:53:14.485898+00:00"
   }
 }
