@@ -3,28 +3,20 @@
   "paused": false,
   "open": [
     {
-      "symbol": "SOCKS",
-      "chain": "solana",
-      "address": "HTXXNGjyhNLnvzeqWE3G32aKKja6La37dYYWnewspump",
-      "source": "new",
-      "entry_price": 0.00015,
-      "peak_price": 0.00015,
-      "trailing_active": false,
-      "entry_time": "2026-12-31T01:29:03.920146+00:00",
-      "score": 87,
-      "status": "open"
-    },
-    {
       "symbol": "Grok 5",
       "chain": "robinhood",
       "address": "0xA9b12aDB1b2a86b67925F4762459272358cF537E",
       "source": "new",
       "entry_price": 0.000155,
-      "peak_price": 0.000155,
-      "trailing_active": false,
+      "peak_price": 0.0001968,
+      "trailing_active": true,
       "entry_time": "2026-12-31T01:29:05.504352+00:00",
       "score": 67,
-      "status": "open"
+      "status": "open",
+      "api_failures": 0,
+      "current_pct": 26.97,
+      "peak_volume_m5": 36241.54,
+      "milestones_hit": []
     }
   ],
   "closed": [
@@ -329091,6 +329083,25 @@
       "exit_price": 0.0003321,
       "exit_pct": 20.37,
       "exit_time": "2026-12-31T00:24:17.042435+00:00"
+    },
+    {
+      "symbol": "SOCKS",
+      "chain": "solana",
+      "address": "HTXXNGjyhNLnvzeqWE3G32aKKja6La37dYYWnewspump",
+      "source": "new",
+      "entry_price": 0.00015,
+      "peak_price": 0.00015,
+      "trailing_active": false,
+      "entry_time": "2026-12-31T01:29:03.920146+00:00",
+      "score": 87,
+      "status": "SL",
+      "api_failures": 0,
+      "current_pct": -13.07,
+      "peak_volume_m5": 10890.55,
+      "milestones_hit": [],
+      "exit_price": 0.0001304,
+      "exit_pct": -13.07,
+      "exit_time": "2026-12-31T01:31:02.650515+00:00"
     }
   ],
   "alerted": {
@@ -345781,6 +345792,7 @@
     "EGWJ2XeywEXJMQ9HC2YK3pP5xhnxiykv4y9cLvEzpump": "2026-12-30T23:11:42.161361+00:00",
     "EKPUmiyGSqPAJHq3C84b6jP3WAKW9nrJARr9nXETpump": "2026-12-30T23:23:04.964137+00:00",
     "3dCmpCZN7SZPenzih9JaR7x5kHJ8Qkmhndrm6zxYpump": "2026-12-30T23:34:54.971801+00:00",
-    "6bvaYFpx512RBzHE8E4Fhwd2T3haBNRdwNETcN1Kpump": "2026-12-31T00:24:17.042435+00:00"
+    "6bvaYFpx512RBzHE8E4Fhwd2T3haBNRdwNETcN1Kpump": "2026-12-31T00:24:17.042435+00:00",
+    "HTXXNGjyhNLnvzeqWE3G32aKKja6La37dYYWnewspump": "2026-12-31T01:31:02.650515+00:00"
   }
 }
