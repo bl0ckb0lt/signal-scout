@@ -3,18 +3,6 @@
   "paused": false,
   "open": [
     {
-      "symbol": "GROK5",
-      "chain": "solana",
-      "address": "BptUhhvqBEz644n15SQtLbbmEQB9WeVWpXd8fpfXpump",
-      "source": "new",
-      "entry_price": 0.0002593,
-      "peak_price": 0.0002593,
-      "trailing_active": false,
-      "entry_time": "2027-01-02T17:21:00.700246+00:00",
-      "score": 81,
-      "status": "open"
-    },
-    {
       "symbol": "League",
       "chain": "solana",
       "address": "G38J8gR3v4Ar7iuR6AmWyNoz4uX2Rkouzea5HDSzpump",
@@ -24,7 +12,11 @@
       "trailing_active": false,
       "entry_time": "2027-01-02T17:21:02.749905+00:00",
       "score": 69,
-      "status": "open"
+      "status": "open",
+      "api_failures": 0,
+      "current_pct": -2.55,
+      "peak_volume_m5": 15827.73,
+      "milestones_hit": []
     }
   ],
   "closed": [
@@ -330050,6 +330042,25 @@
       "exit_price": 0.0001699,
       "exit_pct": 30.59,
       "exit_time": "2027-01-02T13:52:17.631208+00:00"
+    },
+    {
+      "symbol": "GROK5",
+      "chain": "solana",
+      "address": "BptUhhvqBEz644n15SQtLbbmEQB9WeVWpXd8fpfXpump",
+      "source": "new",
+      "entry_price": 0.0002593,
+      "peak_price": 0.0002593,
+      "trailing_active": false,
+      "entry_time": "2027-01-02T17:21:00.700246+00:00",
+      "score": 81,
+      "status": "SL",
+      "api_failures": 0,
+      "current_pct": -19.32,
+      "peak_volume_m5": 95587.44,
+      "milestones_hit": [],
+      "exit_price": 0.0002092,
+      "exit_pct": -19.32,
+      "exit_time": "2027-01-02T17:21:52.293267+00:00"
     }
   ],
   "alerted": {
@@ -346785,6 +346796,7 @@
     "0xDd4EC2bB2C88A4A8Aa3439aE8A7896E15CA76839": "2027-01-02T11:47:19.367748+00:00",
     "4hNTcywjsx59GrTdwGScB1Lp2njHmo69FkEzntv9pump": "2027-01-02T12:04:53.308128+00:00",
     "29n419Snr2pFg9s8wUqb9xAL4tnwF5Axr6qjjWLBpump": "2027-01-02T12:42:37.327097+00:00",
-    "2MorrwUZmQAm6Kdf9xoNuxQSWHtAQtHnAR3rEjCrpump": "2027-01-02T13:52:17.631208+00:00"
+    "2MorrwUZmQAm6Kdf9xoNuxQSWHtAQtHnAR3rEjCrpump": "2027-01-02T13:52:17.631208+00:00",
+    "BptUhhvqBEz644n15SQtLbbmEQB9WeVWpXd8fpfXpump": "2027-01-02T17:21:52.293267+00:00"
   }
 }
